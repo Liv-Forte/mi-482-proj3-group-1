@@ -21,7 +21,7 @@ public class DayNightCycle : MonoBehaviour
     private float timer;
     private void Update()
     {
-        timer = (timer+Time.deltaTime) % cycleDuration;
+        timer = (timer + Time.deltaTime) % cycleDuration;
 
         float angle = (timer / cycleDuration) * 360f;
         //float t = Mathf.InverseLerp(dayIntenstity, nightIntenstity, t);
