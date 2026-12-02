@@ -19,10 +19,30 @@ public class TimeController : MonoBehaviour
     private Light sunLight;
 
     [SerializeField]
+    private Light moonLight;
+
+    public Material skybox;
+    
+    [SerializeField]
     private float sunriseHour;
 
     [SerializeField]
     private float sunsetHour;
+
+    [SerializeField]
+    private Color dayAmbientLight;
+
+    [SerializeField]
+    private Color nightAmbientLight;
+
+    [SerializeField]
+    private AnimationCurve lightChangeCurve;
+
+    [SerializeField]
+    private float maxSunLightIntensity;
+
+    [SerializeField]
+    private float maxMoonLightIntensity;
 
     private DateTime currentTime;
 
@@ -43,6 +63,15 @@ public class TimeController : MonoBehaviour
     {
         UpdateTimeOfDay();
         RotateSun();
+        UpdateLightSettings();
+
+        if (skybox != null)
+        {
+            //skybox.SetColor("_ZenithColor", Color.Lerp(dayZenith, nightZenith, t));
+            //skybox.SetColor("_HorizonColor", Color.Lerp(dayHorizon, nightHorizon, t));
+            //skybox.SetFloat("_AtmosphereThickness", Mathf.Lerp(0.5f, 1f, t));
+            skybox.SetFloat("_EnableStars", Mathf.Lerp(0f, 1f, sunsetHour));
+        }
     }
 
     private void UpdateTimeOfDay()
@@ -79,6 +108,14 @@ public class TimeController : MonoBehaviour
         }
 
         sunLight.transform.rotation = Quaternion.AngleAxis(sunLightRotation, Vector3.right);
+    }
+
+    private void UpdateLightSettings()
+    {
+        float dotProduct = Vector3.Dot(sunLight.transform.forward, Vector3.down); //like (-1,1)
+        sunLight.intensity = Mathf.Lerp(0, maxSunLightIntensity, lightChangeCurve.Evaluate(dotProduct));
+        moonLight.intensity = Mathf.Lerp(maxMoonLightIntensity, 0, lightChangeCurve.Evaluate(dotProduct));
+        RenderSettings.ambientLight = Color.Lerp(nightAmbientLight, dayAmbientLight, lightChangeCurve.Evaluate(dotProduct));
     }
 
     private TimeSpan CalculateTimeDifference(TimeSpan fromTime, TimeSpan toTime)
