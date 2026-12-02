@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Anchor
   - basketentry
+  - Harvester
   layers:
   - Default
   - TransparentFX
