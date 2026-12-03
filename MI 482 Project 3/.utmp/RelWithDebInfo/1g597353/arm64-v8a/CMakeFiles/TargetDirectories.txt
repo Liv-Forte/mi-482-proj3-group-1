@@ -1,0 +1,5 @@
+/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/.utmp/RelWithDebInfo/1g597353/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/.utmp/RelWithDebInfo/1g597353/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/.utmp/RelWithDebInfo/1g597353/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/.utmp/RelWithDebInfo/1g597353/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/.utmp/RelWithDebInfo/1g597353/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
