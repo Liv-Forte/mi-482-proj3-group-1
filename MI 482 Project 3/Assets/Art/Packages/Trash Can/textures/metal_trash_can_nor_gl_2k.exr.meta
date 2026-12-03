@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: ae5b7289f785c4b44a13018d0da4ebcb
+guid: be06a906e35c9eb428c39a89faa9dd3f
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -94,7 +94,7 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: WindowsStoreApps
+    buildTarget: Android
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1

@@ -4,17 +4,18 @@ using UnityEngine;
 public class FullCrop : MonoBehaviour
 {
     public Transform harvestPosition;
-    
+
     void Start()
     {
-        if (transform.parent.GetComponent<PlanterTest>() == null) enabled = false;
-        if(harvestPosition == null) harvestPosition = this.transform;
-        
+        if (transform.parent.GetComponent<PlanterTest>() == null)
+            enabled = false;
+        if (harvestPosition == null)
+            harvestPosition = this.transform;
     }
-    
+
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.tag == "Sickle")
+        if (other.gameObject.tag == "Harvester")
         {
             GetComponentInParent<PlanterTest>().Harvest(harvestPosition);
         }

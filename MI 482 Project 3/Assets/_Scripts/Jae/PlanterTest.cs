@@ -10,12 +10,13 @@ public class PlanterTest : MonoBehaviour
     public float progress = 0;
     public int stage = 0;
     private GameObject crop;
-    
 
     void OnTriggerEnter(Collider other)
     {
-        if (data != null) return;
-        if (other.gameObject.GetComponentInParent<CropTest>() == null) return;
+        if (data != null)
+            return;
+        if (other.gameObject.GetComponentInParent<CropTest>() == null)
+            return;
 
         data = other.gameObject.GetComponentInParent<CropTest>().GetData();
         Destroy(other.transform.parent.gameObject);
@@ -30,26 +31,28 @@ public class PlanterTest : MonoBehaviour
 
     void Update()
     {
-        if (!growing) return;
-        
-        progress += Time.deltaTime;
-        if (Mathf.FloorToInt(progress / (data.growTime / data.growthStages.Count)) >= stage)
-        {
-            stage++;
-            Destroy(crop);
-            crop = Instantiate(data.growthStages[stage-1], transform);
-        }
+        if (!growing)
+            return;
 
+        progress += Time.deltaTime;
         if (progress >= data.growTime)
         {
             growing = false;
+        }
+
+        if (Mathf.FloorToInt(progress / (data.growTime / (data.growthStages.Count - 1))) >= stage)
+        {
+            Destroy(crop);
+            crop = Instantiate(data.growthStages[stage], transform);
+            stage++;
         }
     }
 
     public void Harvest(Transform pos)
     {
-        if (data == null) return;
-        
+        if (data == null)
+            return;
+
         Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
         growing = false;
         data = null;
