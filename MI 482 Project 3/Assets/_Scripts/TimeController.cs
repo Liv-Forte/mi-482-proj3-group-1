@@ -6,12 +6,14 @@ using TMPro;
 
 public class TimeController : MonoBehaviour
 {
+    [Header("Time Speed and Start")]
     [SerializeField]
     private float timeMult;
 
     [SerializeField]
     private float startHour;
 
+    [Header("Hierarchy Items")]
     [SerializeField]
     private TextMeshProUGUI timeText;
 
@@ -22,19 +24,35 @@ public class TimeController : MonoBehaviour
     private Light moonLight;
 
     public Material skybox;
-    
+
+    [Header("Sunrise/Sunset")]
     [SerializeField]
     private float sunriseHour;
 
     [SerializeField]
     private float sunsetHour;
 
+    [Header("Day Colors")]
     [SerializeField]
     private Color dayAmbientLight;
 
+    [SerializeField] 
+    private Color dayHorizon;
+
+    [SerializeField] 
+    private Color dayZenith;
+
+    [Header ("Night Colors")]
     [SerializeField]
     private Color nightAmbientLight;
 
+    [SerializeField]
+    private Color nightZenith;
+
+    [SerializeField] 
+    private Color nightHorizon;
+
+    [Header("Light Manipulators")]
     [SerializeField]
     private AnimationCurve lightChangeCurve;
 
@@ -65,18 +83,12 @@ public class TimeController : MonoBehaviour
         RotateSun();
         UpdateLightSettings();
 
-        if (skybox != null)
-        {
-            //skybox.SetColor("_ZenithColor", Color.Lerp(dayZenith, nightZenith, t));
-            //skybox.SetColor("_HorizonColor", Color.Lerp(dayHorizon, nightHorizon, t));
-            //skybox.SetFloat("_AtmosphereThickness", Mathf.Lerp(0.5f, 1f, t));
-            skybox.SetFloat("_EnableStars", Mathf.Lerp(0f, 1f, sunsetHour));
-        }
+
     }
 
     private void UpdateTimeOfDay()
     {
-        currentTime = currentTime.AddSeconds(Time.deltaTime + timeMult);
+        currentTime = currentTime.AddSeconds(Time.deltaTime * timeMult);
 
         if (timeText != null)
         {
@@ -112,10 +124,20 @@ public class TimeController : MonoBehaviour
 
     private void UpdateLightSettings()
     {
-        float dotProduct = Vector3.Dot(sunLight.transform.forward, Vector3.down); //like (-1,1)
+        float dotProduct = Vector3.Dot(sunLight.transform.forward, Vector3.down); //like (-1,1) or (1,-1)
         sunLight.intensity = Mathf.Lerp(0, maxSunLightIntensity, lightChangeCurve.Evaluate(dotProduct));
         moonLight.intensity = Mathf.Lerp(maxMoonLightIntensity, 0, lightChangeCurve.Evaluate(dotProduct));
         RenderSettings.ambientLight = Color.Lerp(nightAmbientLight, dayAmbientLight, lightChangeCurve.Evaluate(dotProduct));
+        
+        if (skybox != null)
+        {
+            //Personal note to remember: for Mathf.Lerp(x, y, z), z is expected to be either 0 or 1
+
+            skybox.SetColor("_ZenithColor", Color.Lerp(nightZenith, dayZenith, lightChangeCurve.Evaluate(dotProduct)));
+            skybox.SetColor("_HorizonColor", Color.Lerp(nightHorizon, dayHorizon,  lightChangeCurve.Evaluate(dotProduct)));
+            //skybox.SetFloat("_AtmosphereThickness", Mathf.Lerp(0.5f, 1f, t));
+            skybox.SetFloat("_EnableStars", Mathf.Lerp(1f, 0f, lightChangeCurve.Evaluate(dotProduct)));
+        }
     }
 
     private TimeSpan CalculateTimeDifference(TimeSpan fromTime, TimeSpan toTime)
