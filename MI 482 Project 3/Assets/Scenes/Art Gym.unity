@@ -1387,20 +1387,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sickle
       objectReference: {fileID: 0}
-    - target: {fileID: 8971081262405955500, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
-      propertyPath: m_Center.y
-      value: 0.025
-      objectReference: {fileID: 0}
-    - target: {fileID: 8971081262405955500, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
-      propertyPath: m_Center.z
-      value: 0.16
-      objectReference: {fileID: 0}
-    - target: {fileID: 8971081262405955500, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 3474427139270498079, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -1475,26 +1462,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 969720652}
     m_Modifications:
-    - target: {fileID: 5064412715793159273, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
-      propertyPath: m_Height
-      value: 0.57
-      objectReference: {fileID: 0}
-    - target: {fileID: 5064412715793159273, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
-      propertyPath: m_Radius
-      value: 0.04
-      objectReference: {fileID: 0}
-    - target: {fileID: 5064412715793159273, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
-      propertyPath: m_Center.x
-      value: 0.62
-      objectReference: {fileID: 0}
-    - target: {fileID: 5064412715793159273, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
-      propertyPath: m_Center.y
-      value: 0.02
-      objectReference: {fileID: 0}
-    - target: {fileID: 5064412715793159273, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6740245657368228464, guid: f9c4ae275c3719c478bcdd814e6165f8, type: 3}
       propertyPath: m_Name
       value: Axe
@@ -2171,14 +2138,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 969720652}
     m_Modifications:
-    - target: {fileID: 2189640428203123315, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2189640428203123315, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_ExcludeLayers.m_Bits
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3201897623338328209, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.006
@@ -2222,22 +2181,6 @@ PrefabInstance:
     - target: {fileID: 4886678226351124509, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_Name
       value: Watering Can
-      objectReference: {fileID: 0}
-    - target: {fileID: 5374071944289309474, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_Mass
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 5374071944289309474, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_ImplicitCom
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5374071944289309474, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_AngularDamping
-      value: 0.02
-      objectReference: {fileID: 0}
-    - target: {fileID: 5374071944289309474, guid: a9b0910247a453240a77a939e94981c7, type: 3}
-      propertyPath: m_CenterOfMass.y
-      value: 0.1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
