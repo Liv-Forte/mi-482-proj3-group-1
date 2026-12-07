@@ -1,11 +1,15 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
-public class Grow : MonoBehaviour
+using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit;
+
+public class PlantPlot : MonoBehaviour
 {
     [SerializeField] XRSocketInteractor socket;
-    [SerializeField] GameObject[] stagePrefabs;
+    [SerializeField] GameObject[] stagePrefabs; // -> Prefab list
     [SerializeField] float totalGrowTime = 30f;
 
     GameObject currentVisual;
@@ -49,7 +53,7 @@ public class Grow : MonoBehaviour
             stagePrefabs.Length - 1);
 
         if (newStage != stage) SetStage(newStage);
-        if (timer >= totalGrowTime) growing = false;
+        if (timer >= totalGrowTime) growing = false; // -> When fully grown
     }
 
     void SetStage(int index)
@@ -58,4 +62,5 @@ public class Grow : MonoBehaviour
         if (currentVisual) Destroy(currentVisual);
         currentVisual = Instantiate(stagePrefabs[index], transform);
     }
+    
 }

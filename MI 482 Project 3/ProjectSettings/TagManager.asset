@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Anchor
   - basketentry
+  - trashable
   - Harvester
   layers:
   - Default
@@ -18,10 +19,10 @@ TagManager:
   - player
   - plants
   - plantsinbasket
-  - 
-  - 
-  - 
-  - 
+  - trashable
+  - harvester
+  - zambie
+  - ground
   - 
   - 
   - 
