@@ -15,6 +15,7 @@ public class FullCrop : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
+        Debug.Log("OnTriggerEnter");
         if (other.gameObject.tag == "Harvester")
         {
             GetComponentInParent<PlanterTest>().Harvest(harvestPosition);
