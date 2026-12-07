@@ -1,10 +1,10 @@
 # ninja log v5
-1	357	1796594067586885277	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	c428ab9d7d5ee471
-1	360	1796594067588760749	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	98401958bf6e238e
-0	369	1796594067599092491	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f3725ef8cb7a83e8
-1	372	1796594067602245056	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	a696825e4759a99d
-1	396	1796594067626845611	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	893d52d113d31900
-1	421	1796594067651044205	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b238d6f59b4f8703
-1	497	1796594067727125054	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9b937cfebe7ef888
-0	552	1796594067782070165	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	7baf14068d424553
-552	591	1796594067821358995	/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1g597353/obj/arm64-v8a/libgame.so	a3c8410b0b1fc894
+1	353	1796674246003274178	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	c428ab9d7d5ee471
+1	358	1796674246008938840	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	98401958bf6e238e
+1	367	1796674246018560332	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f3725ef8cb7a83e8
+1	370	1796674246020987288	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	a696825e4759a99d
+1	392	1796674246043017979	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	893d52d113d31900
+1	425	1796674246076335118	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b238d6f59b4f8703
+1	496	1796674246147503935	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9b937cfebe7ef888
+0	548	1796674246199167934	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	7baf14068d424553
+548	586	1796674246237441653	/Users/oliviaforte/MI 482/mi-482-proj3-group-1/MI 482 Project 3/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1g597353/obj/arm64-v8a/libgame.so	a3c8410b0b1fc894
