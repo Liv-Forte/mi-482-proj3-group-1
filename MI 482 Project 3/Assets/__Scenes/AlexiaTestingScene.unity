@@ -934,6 +934,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
+      propertyPath: dayTimer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: sunLight
       value: 
       objectReference: {fileID: 5820425613847501671}
@@ -941,6 +945,10 @@ PrefabInstance:
       propertyPath: moonLight
       value: 
       objectReference: {fileID: 6710672368961210244}
+    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
+      propertyPath: nightTimer
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 5816079037562051094, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.46193
