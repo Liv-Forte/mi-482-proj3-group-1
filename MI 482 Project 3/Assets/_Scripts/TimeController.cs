@@ -14,8 +14,8 @@ public class TimeController : MonoBehaviour
     private float startHour;
 
     [Header("Hierarchy Items")]
-    [SerializeField]
-    private TextMeshProUGUI timeText;
+    //[SerializeField]
+    //private TextMeshProUGUI timeText;
 
     [SerializeField]
     private Light sunLight;
@@ -90,10 +90,10 @@ public class TimeController : MonoBehaviour
     {
         currentTime = currentTime.AddSeconds(Time.deltaTime * timeMult);
 
-        if (timeText != null)
+        /*if (timeText != null)
         {
             timeText.text = currentTime.ToString("HH:mm");
-        }
+        }*/
     }
 
     private void RotateSun()
@@ -129,7 +129,7 @@ public class TimeController : MonoBehaviour
         moonLight.intensity = Mathf.Lerp(maxMoonLightIntensity, 0, lightChangeCurve.Evaluate(dotProduct));
         RenderSettings.ambientLight = Color.Lerp(nightAmbientLight, dayAmbientLight, lightChangeCurve.Evaluate(dotProduct));
         
-        if (skybox != null)
+        /*if (skybox != null)
         {
             //Personal note to remember: for Mathf.Lerp(x, y, z), z is expected to be either 0 or 1
 
@@ -137,7 +137,7 @@ public class TimeController : MonoBehaviour
             skybox.SetColor("_HorizonColor", Color.Lerp(nightHorizon, dayHorizon,  lightChangeCurve.Evaluate(dotProduct)));
             //skybox.SetFloat("_AtmosphereThickness", Mathf.Lerp(0.5f, 1f, t));
             skybox.SetFloat("_EnableStars", Mathf.Lerp(1f, 0f, lightChangeCurve.Evaluate(dotProduct)));
-        }
+        }*/
     }
 
     private TimeSpan CalculateTimeDifference(TimeSpan fromTime, TimeSpan toTime)
