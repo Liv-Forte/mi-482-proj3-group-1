@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6299123407450414024}
   - component: {fileID: 8110433261185855234}
   - component: {fileID: -5068124537538947194}
+  - component: {fileID: -5124509561886087236}
   m_Layer: 0
   m_Name: SM_Pepper_Stage4
   m_TagString: Untagged
@@ -112,3 +113,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.9469258, y: 1.0234938, z: 0.8679385}
   m_Center: {x: -0.0000052452087, y: 0.5117456, z: 0}
+--- !u!114 &-5124509561886087236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7750396324088991447}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}
