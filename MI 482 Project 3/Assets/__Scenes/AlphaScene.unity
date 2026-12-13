@@ -1830,6 +1830,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5811206216117402598, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 2346279310490919729, guid: a6dd15c71ea6c4f238e29067861c1496, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1895,6 +1899,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4464107056413130524, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 982797418299563673, guid: 997c7d5c07cc7405989bf127c27107d1, type: 3}
     - target: {fileID: 6042977244251752011, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
       propertyPath: m_Name
       value: Beetroot Seed
@@ -2377,6 +2385,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1239171815549063187, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 7605346167260249944, guid: a5d15b4aba1a043508f2f5c8934e734e, type: 3}
     - target: {fileID: 4748524629327634072, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
       propertyPath: m_Name
       value: Tomato Seed
@@ -2406,6 +2418,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Carrot Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 3271005566015853683, guid: 2af6365010176954cb9c93ab77d52808, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 5225007190048359772, guid: 1d37f6801cc1d489a8d786ce74a465aa, type: 3}
     - target: {fileID: 6654891277652008731, guid: 2af6365010176954cb9c93ab77d52808, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.7113099
@@ -3923,6 +3939,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wheat Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 4817234039052943630, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 6795432714321856215, guid: 39697c1d226d7439eb7ba98817d9087c, type: 3}
     - target: {fileID: 6311712614670430767, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.7113099
@@ -4667,6 +4687,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eggplant Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 7264274217085115397, guid: 2a87111042d14cd4a941e9f63bba86f8, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 8959795966112416564, guid: 9a05c3795fd3345dc9bfa58745b337e7, type: 3}
     - target: {fileID: 7835853123126060840, guid: 2a87111042d14cd4a941e9f63bba86f8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5963101
@@ -4970,6 +4994,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Garlic Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 4443172434505078405, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 2166530276660252617, guid: 883cc26a63314448d91dc90d7a1b0558, type: 3}
     - target: {fileID: 7197746965333425667, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.8393102
@@ -6513,6 +6541,10 @@ PrefabInstance:
       propertyPath: growTime
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 7804733203841744781, guid: 533264a766f880f4fb1d2cd40f82be47, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 7750396324088991447, guid: af0ea24f16e8c487bbb32a9d839a308b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6578,6 +6610,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lettuce Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 5484378471928539846, guid: ea595659caf6b2f4dbd2203f37da1d9e, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 5933120404440523373, guid: 0a9751b9c9d3e418cac1c6d182171e62, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6840,6 +6876,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Corn Seed
       objectReference: {fileID: 0}
+    - target: {fileID: 6382490428086601934, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 7095984043430476503, guid: 741453012dbf34f429b9e7e23f94b3f1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9484,6 +9524,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7320266633697533917, guid: a70cc996016f79c44abe31c7faecd44c, type: 3}
+      propertyPath: badHarvestCrop
+      value: 
+      objectReference: {fileID: 6665018190580076121, guid: 696187fcd68534860a39e0689ed99428, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

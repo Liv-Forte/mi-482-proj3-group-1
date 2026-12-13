@@ -7,6 +7,7 @@ public class CropTest : MonoBehaviour
     public List<GameObject> growthStages = new List<GameObject>();
     public float growTime;
     public GameObject harvestCrop;
+    public GameObject badHarvestCrop;
     
     public SeedData GetData()
     {

@@ -53,7 +53,16 @@ public class PlanterTest : MonoBehaviour
         if (data == null)
             return;
 
-        Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
+        // Previous code: (I didn't want to delete)
+        //Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
+
+        // 10 percent chance of being a bad crop (set to 75 for testing)
+        GameObject prefab = (data.badHarvestCrop != null && UnityEngine.Random.value < 0.75f)
+            ? data.badHarvestCrop
+            : data.harvestCrop;
+
+        Instantiate(prefab, pos.transform.position, Quaternion.identity);
+
         growing = false;
         data = null;
         progress = 0;
