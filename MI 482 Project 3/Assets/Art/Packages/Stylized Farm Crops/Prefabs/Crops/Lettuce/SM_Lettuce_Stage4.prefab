@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7976621145425442674}
   - component: {fileID: 5284501246334665656}
   - component: {fileID: 4228889560102743007}
+  - component: {fileID: 3674576455665227658}
   m_Layer: 0
   m_Name: SM_Lettuce_Stage4
   m_TagString: Untagged
@@ -112,3 +113,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0382507, y: 0.43600404, z: 1.0043045}
   m_Center: {x: 0.000007301569, y: 0.21800146, z: 0}
+--- !u!114 &3674576455665227658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5933120404440523373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1

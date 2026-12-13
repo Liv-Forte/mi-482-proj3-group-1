@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2518925025819089622}
   - component: {fileID: 365341046354816540}
   - component: {fileID: -7675839170517142144}
+  - component: {fileID: 3988038782767240460}
   m_Layer: 0
   m_Name: SM_Garlic_Stage4
   m_TagString: Untagged
@@ -112,3 +113,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.18591206, y: 0.5088229, z: 0.28074703}
   m_Center: {x: -0.0000053942204, y: 0.2544104, z: 0}
+--- !u!114 &3988038782767240460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2166530276660252617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1
