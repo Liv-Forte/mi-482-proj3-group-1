@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4291742334896784100}
   - component: {fileID: 8424724422582750056}
   - component: {fileID: 5134829008736219749}
+  - component: {fileID: 3464274258364868988}
   m_Layer: 0
   m_Name: SM_Pumpkin_Stage4
   m_TagString: Untagged
@@ -126,3 +127,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FullCrop
   harvestPosition: {fileID: 0}
+--- !u!114 &3464274258364868988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2346279310490919729}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1

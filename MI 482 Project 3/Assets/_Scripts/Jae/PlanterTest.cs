@@ -5,28 +5,38 @@ using UnityEngine;
 public class PlanterTest : MonoBehaviour
 {
     private SeedData data = null;
+    public bool growOnStart = false;
     public bool growing = false;
 
     public float progress = 0;
     public int stage = 0;
     private GameObject crop;
+    private bool watered = false;
 
     void OnTriggerEnter(Collider other)
     {
+        if (other.tag == "Water" && !watered && data != null && !growOnStart)
+        {
+            watered = true;
+            StartGrowth();
+        }
+
         if (data != null)
             return;
+
         if (other.gameObject.GetComponentInParent<CropTest>() == null)
             return;
 
         data = other.gameObject.GetComponentInParent<CropTest>().GetData();
+        crop = Instantiate(data.growthStages[0], transform);
         Destroy(other.transform.parent.gameObject);
-        StartGrowth();
+        if (growOnStart)
+            StartGrowth();
     }
 
     void StartGrowth()
     {
         growing = true;
-        crop = Instantiate(data.growthStages[0], transform);
     }
 
     void Update()
@@ -54,9 +64,11 @@ public class PlanterTest : MonoBehaviour
             return;
 
         Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
-        growing = false;
         data = null;
+        growing = false;
+        watered = false;
         progress = 0;
+        stage = 0;
         Destroy(crop);
     }
 }

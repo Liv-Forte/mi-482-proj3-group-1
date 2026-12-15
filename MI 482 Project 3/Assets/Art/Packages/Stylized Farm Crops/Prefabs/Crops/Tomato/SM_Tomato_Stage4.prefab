@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6156303259932011079}
   - component: {fileID: 8253799024180813453}
   - component: {fileID: 713921532760662423}
+  - component: {fileID: -6811590142112234710}
   m_Layer: 0
   m_Name: SM_Tomato_Stage4
   m_TagString: Untagged
@@ -112,3 +113,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.8954337, y: 1.2195513, z: 1.1063278}
   m_Center: {x: -0.0000027120113, y: 0.60977554, z: 0}
+--- !u!114 &-6811590142112234710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7605346167260249944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}

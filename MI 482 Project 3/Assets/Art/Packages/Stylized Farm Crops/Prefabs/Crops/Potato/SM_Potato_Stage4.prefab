@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6961137319268424518}
   - component: {fileID: 5151584484845776780}
   - component: {fileID: -6265675343638280984}
+  - component: {fileID: -6849187862194919362}
   m_Layer: 0
   m_Name: SM_Potato_Stage4
   m_TagString: Untagged
@@ -112,3 +113,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6673783, y: 0.496926, z: 0.7108574}
   m_Center: {x: -0.0000020712614, y: 0.24846289, z: 0}
+--- !u!114 &-6849187862194919362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6665018190580076121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}
