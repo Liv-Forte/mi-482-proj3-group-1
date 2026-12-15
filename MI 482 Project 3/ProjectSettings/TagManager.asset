@@ -8,6 +8,7 @@ TagManager:
   - basketentry
   - trashable
   - Harvester
+  - Water
   layers:
   - Default
   - TransparentFX

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8771360410767197162}
   - component: {fileID: 2458084892488630055}
   - component: {fileID: 8856196278889258678}
+  - component: {fileID: 6830610859015682452}
   - component: {fileID: 2023178832443759223}
   m_Layer: 12
   m_Name: Person Activated
@@ -30,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.74367, y: 0.74367, z: 0.74367}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 734822265077272748}
@@ -85,7 +86,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.35
-  m_Speed: 0.86
+  m_Speed: 1.04
   m_Acceleration: 8
   avoidancePriority: 58
   m_AngularSpeed: 120.1
@@ -97,6 +98,23 @@ NavMeshAgent:
   m_BaseOffset: 0.9
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &6830610859015682452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4395875136541295360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f831ce50e264a149af23d2b917411f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NavMeshFollower
+  target: {fileID: 0}
+  stoppingDistance: 2
+  repathInterval: 0.2
+  faceTargetWhenStopped: 1
+  faceTurnSpeed: 5
 --- !u!114 &2023178832443759223
 MonoBehaviour:
   m_ObjectHideFlags: 0
