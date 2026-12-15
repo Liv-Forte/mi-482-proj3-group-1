@@ -6,7 +6,9 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 public class DepositZone : MonoBehaviour
 {
     //Got the idea from my previous Centipede project so I can change the quota counter from here.
-    public QuotaManager quotaManager { get; set; }
+    //public QuotaManager quotaManager { get; set; }
+
+    public int collection;
 
     private void OnTriggerEnter(Collider plant)
     {
@@ -25,7 +27,8 @@ public class DepositZone : MonoBehaviour
             return;
         }
 
-        quotaManager.collected++;
+        collection++;
+        QuotaManager.Instance.collected = collection;
 
     }
 }
