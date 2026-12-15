@@ -190,7 +190,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e0742102df725945bfb124d4d795c88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DepositZone
-  collection: 0
 --- !u!1 &128000492
 GameObject:
   m_ObjectHideFlags: 0
@@ -423,6 +422,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+      propertyPath: m_UseGravity
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.0048074
@@ -1425,11 +1432,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_UseGravity
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_IsKinematic
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalPosition.x

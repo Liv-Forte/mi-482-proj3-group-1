@@ -8,7 +8,7 @@ public class DepositZone : MonoBehaviour
     //Got the idea from my previous Centipede project so I can change the quota counter from here.
     //public QuotaManager quotaManager { get; set; }
 
-    public int collection;
+    private int collection;
 
     private void OnTriggerEnter(Collider plant)
     {
@@ -30,5 +30,6 @@ public class DepositZone : MonoBehaviour
         collection++;
         QuotaManager.Instance.collected = collection;
 
+        Destroy(target);
     }
 }
