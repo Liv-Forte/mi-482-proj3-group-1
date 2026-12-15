@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 330823920279006488}
   - component: {fileID: 2554567742015298002}
   - component: {fileID: -1750355597043120562}
-  - component: {fileID: 1180310643749642168}
   m_Layer: 0
   m_Name: SM_Strawberry_Stage4
   m_TagString: Untagged
@@ -113,16 +112,3 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.8105147, y: 0.39118573, z: 0.7193768}
   m_Center: {x: 0.000007644296, y: 0.19559334, z: 0}
---- !u!114 &1180310643749642168
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4067693447607351303}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
-  harvestPosition: {fileID: 0}

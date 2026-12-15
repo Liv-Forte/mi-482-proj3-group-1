@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3375697430456514838}
   - component: {fileID: 665430640834891228}
   - component: {fileID: 3017318959299858201}
-  - component: {fileID: -8170370491060778854}
+  - component: {fileID: 4143128211952649167}
   m_Layer: 0
   m_Name: SM_Radish_Stage4
   m_TagString: Untagged
@@ -113,7 +113,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.559371, y: 0.523397, z: 0.45000696}
   m_Center: {x: 0.018214643, y: 0.26093623, z: -0.005855426}
---- !u!114 &-8170370491060778854
+--- !u!114 &4143128211952649167
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -122,7 +122,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 1314182289624689673}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
-  harvestPosition: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1

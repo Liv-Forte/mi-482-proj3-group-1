@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8387672156608041027}
   - component: {fileID: 6017381033184224393}
   - component: {fileID: 3173423187810012077}
-  - component: {fileID: -2953347011615850544}
+  - component: {fileID: 323575999097588566}
   m_Layer: 0
   m_Name: SM_Carrot_Stage4
   m_TagString: Untagged
@@ -113,7 +113,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.57829237, y: 0.593136, z: 0.47633892}
   m_Center: {x: -0.000004172325, y: 0.29073068, z: 0}
---- !u!114 &-2953347011615850544
+--- !u!114 &323575999097588566
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -122,7 +122,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 5225007190048359772}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
-  harvestPosition: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1

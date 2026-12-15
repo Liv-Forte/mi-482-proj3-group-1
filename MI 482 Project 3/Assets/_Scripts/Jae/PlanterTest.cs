@@ -5,38 +5,28 @@ using UnityEngine;
 public class PlanterTest : MonoBehaviour
 {
     private SeedData data = null;
-    public bool growOnStart = false;
     public bool growing = false;
 
     public float progress = 0;
     public int stage = 0;
     private GameObject crop;
-    private bool watered = false;
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.tag == "Water" && !watered && data != null && !growOnStart)
-        {
-            watered = true;
-            StartGrowth();
-        }
-
         if (data != null)
             return;
-
         if (other.gameObject.GetComponentInParent<CropTest>() == null)
             return;
 
         data = other.gameObject.GetComponentInParent<CropTest>().GetData();
-        crop = Instantiate(data.growthStages[0], transform);
         Destroy(other.transform.parent.gameObject);
-        if (growOnStart)
-            StartGrowth();
+        StartGrowth();
     }
 
     void StartGrowth()
     {
         growing = true;
+        crop = Instantiate(data.growthStages[0], transform);
     }
 
     void Update()
@@ -63,12 +53,19 @@ public class PlanterTest : MonoBehaviour
         if (data == null)
             return;
 
-        Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
-        data = null;
+        // Previous code: (I didn't want to delete)
+        //Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
+
+        // 10 percent chance of being a bad crop (set to 75 for testing)
+        GameObject prefab = (data.badHarvestCrop != null && UnityEngine.Random.value < 0.75f)
+            ? data.badHarvestCrop
+            : data.harvestCrop;
+
+        Instantiate(prefab, pos.transform.position, Quaternion.identity);
+
         growing = false;
-        watered = false;
+        data = null;
         progress = 0;
-        stage = 0;
         Destroy(crop);
     }
 }
