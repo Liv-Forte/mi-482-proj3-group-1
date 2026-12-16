@@ -63,7 +63,7 @@ public class QuotaManager : MonoBehaviour
 
         if (quotaCollectedText != null)
         {
-            quotaCollectedText.text = collected.ToString("#");
+            quotaCollectedText.text = collected.ToString("0");
         }
 
         if (quotaText != null)
