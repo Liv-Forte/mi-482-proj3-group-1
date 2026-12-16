@@ -20,7 +20,11 @@ public class QuotaManager : MonoBehaviour
     [Header("Quota Manager")]
     [SerializeField]
     private int initialQuota = 10;
+
+    private int quota;
+
     public int collected = 0;
+
     [SerializeField]
     private float quotaIncreaseMultiplier = 1.25f;
 
@@ -28,13 +32,9 @@ public class QuotaManager : MonoBehaviour
     [SerializeField]
     private TextMeshProUGUI quotaCollectedText;
     [SerializeField]
-    private TextMeshProUGUI initialQuotaText;
+    private TextMeshProUGUI quotaText;
 
     [Header("Quota Events")]
-    /*[SerializeField]
-    private UnityEvent OnQuotaUpdated;
-    [SerializeField]
-    private UnityEvent OnQuotaMet;*/
     [SerializeField]
     private UnityEvent OnQuotaFail;
 
@@ -49,8 +49,11 @@ public class QuotaManager : MonoBehaviour
             return;
         }
         Instance = this;
+
+        quota = initialQuota;
         fullDay = fullDayAmount.dayTimer + fullDayAmount.nightTimer;
         dayCountdown = fullDay;
+
     }
 
     // Update is called once per frame
@@ -63,16 +66,17 @@ public class QuotaManager : MonoBehaviour
             quotaCollectedText.text = collected.ToString("#");
         }
 
-        if (initialQuotaText != null)
+        if (quotaText != null)
         {
-            initialQuotaText.text = initialQuota.ToString("#");
+            quotaText.text = quota.ToString("#");
         }
     }
 
     public void Quota()
     {
-
-        int quota = initialQuota;
+        float newDayTimer = fullDayAmount.dayTimer;
+        float newNightTimer = fullDayAmount.nightTimer;
+        float newFullDay;
 
         if(dayCountdown > 0)
         {
@@ -80,17 +84,27 @@ public class QuotaManager : MonoBehaviour
         }
         else if (dayCountdown <= 0)
         {
-            dayCountdown = 0;
+            //dayCountdown = 0;
             if (collected >= quota)
             {
-                quota = Mathf.RoundToInt(quota * quotaIncreaseMultiplier);
+                quota = Mathf.CeilToInt(quota * quotaIncreaseMultiplier);
                 collected = 0;
+
+                newDayTimer += 5;
+                newNightTimer += 5;
             }
             else if(collected < quota)
             {
                 OnQuotaFail.Invoke();
                 Debug.Log("You failed");
             }
+            newFullDay = newDayTimer + newNightTimer;
+
+            fullDayAmount.dayTimer = newDayTimer;
+            fullDayAmount.nightTimer = newNightTimer;
+            fullDay = newFullDay;
+            dayCountdown = fullDay;
         }
+        //Debug.Log(Mathf.RoundToInt(dayCountdown));
     }
 }
