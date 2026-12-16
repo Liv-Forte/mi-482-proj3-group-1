@@ -7,11 +7,14 @@ public class SeedData
     public float growTime;
     public GameObject harvestCrop;
     public GameObject badHarvestCrop;
+    public GameObject badFinalStage;
 
-    public SeedData(List<GameObject> stages, float time, GameObject crop)
+    public SeedData(List<GameObject> stages, float time, GameObject crop,
+                    GameObject badCrop, GameObject badStage)
     {
         growthStages = stages;
         growTime = time;
         harvestCrop = crop;
-    }
-}
+        badHarvestCrop = badCrop;
+        badFinalStage = badStage;
+    }}
