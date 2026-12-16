@@ -1554,7 +1554,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_UseGravity
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1118852909773493034, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_IsKinematic
@@ -1562,7 +1562,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.446
+      value: -0.95
       objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1570,7 +1570,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.521
+      value: -0.19
       objectReference: {fileID: 0}
     - target: {fileID: 2403483662863213885, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1607,6 +1607,14 @@ PrefabInstance:
     - target: {fileID: 3031260119269310343, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_TagString
       value: healthy
+      objectReference: {fileID: 0}
+    - target: {fileID: 3068714482800491179, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3535835282009316946, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
