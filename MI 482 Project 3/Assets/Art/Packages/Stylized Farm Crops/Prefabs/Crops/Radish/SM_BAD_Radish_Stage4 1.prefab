@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 665430640834891228}
   - component: {fileID: 3017318959299858201}
   - component: {fileID: 4392810820147874490}
+  - component: {fileID: 2468243530142082132}
   m_Layer: 0
   m_Name: SM_BAD_Radish_Stage4 1
   m_TagString: Untagged
@@ -128,3 +129,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BadPlant
   isBad: 1
   value: 1
+--- !u!114 &2468243530142082132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314182289624689673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}

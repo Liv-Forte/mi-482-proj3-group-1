@@ -159,7 +159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FullCrop
-  harvestPosition: {fileID: 6815986837273359931}
+  harvestPosition: {fileID: 0}
 --- !u!114 &6630248548649729122
 MonoBehaviour:
   m_ObjectHideFlags: 0

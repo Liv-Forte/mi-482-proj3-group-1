@@ -13,7 +13,7 @@ public class PlanterTest : MonoBehaviour
     private GameObject crop;
     private bool watered = false;
 
-    [Range(0f, 1f)] public float badChance = 0.9f; // chance crop will be bad
+    [Range(0f, 1f)] public float badChance = 0.25f; // chance crop will be bad
     private bool isBad; // true if bad              
 
     void OnTriggerEnter(Collider other)
@@ -72,7 +72,9 @@ public class PlanterTest : MonoBehaviour
             " | badFinalStage=" + (data.badFinalStage == null ? "EMPTY" : data.badFinalStage.name) +
             " | using: " + prefab.name);
 
-            crop = Instantiate(data.growthStages[stage], transform);
+            //crop = Instantiate(data.growthStages[stage], transform);
+            crop = Instantiate(prefab, transform);
+
             stage++;
         }
     }

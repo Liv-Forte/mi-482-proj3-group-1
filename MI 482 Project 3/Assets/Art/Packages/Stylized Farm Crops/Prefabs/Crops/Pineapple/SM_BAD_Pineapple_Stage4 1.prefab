@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9028169703711097147}
   - component: {fileID: -7251190282050996782}
   - component: {fileID: 2237622284742530682}
+  - component: {fileID: 6997822847198524702}
   m_Layer: 0
   m_Name: SM_BAD_Pineapple_Stage4 1
   m_TagString: Untagged
@@ -128,3 +129,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BadPlant
   isBad: 1
   value: 1
+--- !u!114 &6997822847198524702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7370841123650756846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}
