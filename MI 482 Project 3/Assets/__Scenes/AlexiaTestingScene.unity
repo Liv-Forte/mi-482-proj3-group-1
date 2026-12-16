@@ -1300,11 +1300,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuotaManager
   fullDayAmount: {fileID: 316193754}
-  initialQuota: 10
+  initialQuota: 1
   collected: 0
   quotaIncreaseMultiplier: 1.25
   quotaCollectedText: {fileID: 592783058}
-  initialQuotaText: {fileID: 0}
+  quotaText: {fileID: 0}
   OnQuotaFail:
     m_PersistentCalls:
       m_Calls:
@@ -1320,7 +1320,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-  dayCountdown: 0
 --- !u!4 &1461375462
 Transform:
   m_ObjectHideFlags: 0
