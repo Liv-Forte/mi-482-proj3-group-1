@@ -49,13 +49,13 @@ public class QuotaManager : MonoBehaviour
             return;
         }
         Instance = this;
+        fullDay = fullDayAmount.dayTimer + fullDayAmount.nightTimer;
+        dayCountdown = fullDay;
     }
 
     // Update is called once per frame
     void Update()
     {
-        fullDay = fullDayAmount.dayTimer + fullDayAmount.nightTimer;
-
         Quota();
 
         if (quotaCollectedText != null)
@@ -71,12 +71,12 @@ public class QuotaManager : MonoBehaviour
 
     public void Quota()
     {
-        dayCountdown = fullDay;
+
         int quota = initialQuota;
 
         if(dayCountdown > 0)
         {
-            dayCountdown--;
+            dayCountdown -= Time.deltaTime * 1;
         }
         else if (dayCountdown <= 0)
         {
@@ -85,6 +85,11 @@ public class QuotaManager : MonoBehaviour
             {
                 quota = Mathf.RoundToInt(quota * quotaIncreaseMultiplier);
                 collected = 0;
+            }
+            else if(collected < quota)
+            {
+                OnQuotaFail.Invoke();
+                Debug.Log("You failed");
             }
         }
     }

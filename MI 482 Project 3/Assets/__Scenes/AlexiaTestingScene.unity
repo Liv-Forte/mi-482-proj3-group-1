@@ -475,6 +475,10 @@ PrefabInstance:
       value: SM_Pumpkin (1)
       objectReference: {fileID: 0}
     - target: {fileID: 3031260119269310343, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3031260119269310343, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
       propertyPath: m_TagString
       value: trashable
       objectReference: {fileID: 0}
@@ -555,6 +559,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+--- !u!1 &525900213 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3031260119269310343, guid: 6fe397343079d5c41b58ab8dd7952179, type: 3}
+  m_PrefabInstance: {fileID: 251850373}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &592783056
 GameObject:
   m_ObjectHideFlags: 0
@@ -1298,7 +1307,20 @@ MonoBehaviour:
   initialQuotaText: {fileID: 0}
   OnQuotaFail:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 525900213}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  dayCountdown: 0
 --- !u!4 &1461375462
 Transform:
   m_ObjectHideFlags: 0
