@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class QuotaManager : MonoBehaviour
 {
@@ -26,8 +27,19 @@ public class QuotaManager : MonoBehaviour
     [Header("Quota UI")]
     [SerializeField]
     private TextMeshProUGUI quotaCollectedText;
+    [SerializeField]
+    private TextMeshProUGUI initialQuotaText;
+
+    [Header("Quota Events")]
+    /*[SerializeField]
+    private UnityEvent OnQuotaUpdated;
+    [SerializeField]
+    private UnityEvent OnQuotaMet;*/
+    [SerializeField]
+    private UnityEvent OnQuotaFail;
 
     private float fullDay;
+    private float dayCountdown;
 
     private void Awake()
     {
@@ -39,20 +51,41 @@ public class QuotaManager : MonoBehaviour
         Instance = this;
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
     // Update is called once per frame
     void Update()
     {
         fullDay = fullDayAmount.dayTimer + fullDayAmount.nightTimer;
 
+        Quota();
+
         if (quotaCollectedText != null)
         {
             quotaCollectedText.text = collected.ToString("#");
+        }
+
+        if (initialQuotaText != null)
+        {
+            initialQuotaText.text = initialQuota.ToString("#");
+        }
+    }
+
+    public void Quota()
+    {
+        dayCountdown = fullDay;
+        int quota = initialQuota;
+
+        if(dayCountdown > 0)
+        {
+            dayCountdown--;
+        }
+        else if (dayCountdown <= 0)
+        {
+            dayCountdown = 0;
+            if (collected >= quota)
+            {
+                quota = Mathf.RoundToInt(quota * quotaIncreaseMultiplier);
+                collected = 0;
+            }
         }
     }
 }

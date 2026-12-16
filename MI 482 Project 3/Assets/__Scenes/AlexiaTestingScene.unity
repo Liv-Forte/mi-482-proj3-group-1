@@ -1295,6 +1295,10 @@ MonoBehaviour:
   collected: 0
   quotaIncreaseMultiplier: 1.25
   quotaCollectedText: {fileID: 592783058}
+  initialQuotaText: {fileID: 0}
+  OnQuotaFail:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1461375462
 Transform:
   m_ObjectHideFlags: 0
