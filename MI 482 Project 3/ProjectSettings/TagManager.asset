@@ -9,6 +9,7 @@ TagManager:
   - trashable
   - Harvester
   - Water
+  - healthy
   layers:
   - Default
   - TransparentFX
