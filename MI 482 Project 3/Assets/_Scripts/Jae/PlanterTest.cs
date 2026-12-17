@@ -33,6 +33,10 @@ public class PlanterTest : MonoBehaviour
         data = other.gameObject.GetComponentInParent<CropTest>().GetData();
 
         isBad = UnityEngine.Random.value < badChance; // has a chance to become a bad plant
+        if (isBad)
+        {
+            BadPlantCounter.Add();
+        }
 
         crop = Instantiate(data.growthStages[0], transform);
         Destroy(other.transform.parent.gameObject);
@@ -94,11 +98,25 @@ public class PlanterTest : MonoBehaviour
 
         Instantiate(prefab, pos.transform.position, Quaternion.identity);
 
+        if (isBad)
+        {
+            BadPlantCounter.Remove();
+        }  
+        isBad = false;
+
         data = null;
         growing = false;
         watered = false;
         progress = 0;
         stage = 0;
         Destroy(crop);
+    }
+
+    void OnDestroy()
+    {
+        if (data != null && isBad)
+        {
+           BadPlantCounter.Remove(); 
+        } 
     }
 }
