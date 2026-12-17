@@ -195,9 +195,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &20124985
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -499,9 +501,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &71486915
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -633,9 +637,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &86698304
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1075,9 +1081,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &193874666
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1516,7 +1524,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &348707892
 Transform:
   m_ObjectHideFlags: 0
@@ -1541,6 +1549,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 25728324356528322, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 718421484887127012, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 883653585809294897, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 1366746109494445422, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.86
@@ -1581,9 +1601,61 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1616152987026272052, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 1854490140100009940, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
       propertyPath: m_Name
       value: Plot Large 2x2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3316748308622857346, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3400789297641741381, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3672164346036345495, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3744278859657230406, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4994971303725151595, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5018448637207355634, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5071048560569496450, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5497222361706299868, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5707896000440136690, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5899856067672277120, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8425937771042592342, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8545292039307886389, guid: 47417cabd687ad84897b5dfdae10e2bb, type: 3}
+      propertyPath: badChance
+      value: 0.25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1643,9 +1715,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &407705600
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1712,9 +1786,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &410775539
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1781,9 +1857,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &415866688
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1832,7 +1910,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2344506281509588729, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.2424803
+      value: -3.168
       objectReference: {fileID: 0}
     - target: {fileID: 2344506281509588729, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1863,9 +1941,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5811206216117402598, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 2346279310490919729, guid: ebf4643822bfb4d88aeafc0e6942d447, type: 3}
+    - target: {fileID: 5811206216117402598, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 2346279310490919729, guid: a6dd15c71ea6c4f238e29067861c1496, type: 3}
+      objectReference: {fileID: 3031260119269310343, guid: 9a7e8ecda373e4af1994980bc5a382dc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1897,7 +1979,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 929034813206527461, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.9014797
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 929034813206527461, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1932,9 +2014,13 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4464107056413130524, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 982797418299563673, guid: 50d908a8d43bd4d33829d1178e13cb8b, type: 3}
+    - target: {fileID: 4464107056413130524, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 982797418299563673, guid: 997c7d5c07cc7405989bf127c27107d1, type: 3}
+      objectReference: {fileID: 6911154666925341573, guid: 8ebef4eb6cdfe436cb45781b8aa759ee, type: 3}
     - target: {fileID: 6042977244251752011, guid: eaa9fe00ed723ef43a9b1d6d2d86dc7a, type: 3}
       propertyPath: m_Name
       value: Beetroot Seed
@@ -1997,9 +2083,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &431012510
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2276,9 +2364,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &458251072
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2345,9 +2435,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &481252631
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2379,7 +2471,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 344833689505199154, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.2723103
+      value: -2.393
       objectReference: {fileID: 0}
     - target: {fileID: 344833689505199154, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2418,9 +2510,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1239171815549063187, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 7605346167260249944, guid: 08dc5d7ac25b843498719bab4efd67eb, type: 3}
+    - target: {fileID: 1239171815549063187, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 7605346167260249944, guid: a5d15b4aba1a043508f2f5c8934e734e, type: 3}
+      objectReference: {fileID: 9109382185583798619, guid: 42ee5b1571a8648f49e409938da940a3, type: 3}
     - target: {fileID: 4748524629327634072, guid: 69bbf089a78937849bb85b321b95de70, type: 3}
       propertyPath: m_Name
       value: Tomato Seed
@@ -2451,9 +2547,13 @@ PrefabInstance:
       value: Carrot Seed
       objectReference: {fileID: 0}
     - target: {fileID: 3271005566015853683, guid: 2af6365010176954cb9c93ab77d52808, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 5225007190048359772, guid: 8e7bf5c9281704f81bbd786f40f85f92, type: 3}
+    - target: {fileID: 3271005566015853683, guid: 2af6365010176954cb9c93ab77d52808, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 5225007190048359772, guid: 1d37f6801cc1d489a8d786ce74a465aa, type: 3}
+      objectReference: {fileID: 2659548206460917848, guid: baff6b30884574c8989ee048893f9aa6, type: 3}
     - target: {fileID: 6654891277652008731, guid: 2af6365010176954cb9c93ab77d52808, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.7113099
@@ -2719,15 +2819,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3201897623338328209, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.023000002
+      value: 0.857
       objectReference: {fileID: 0}
     - target: {fileID: 3201897623338328209, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.371
+      value: 0.854
       objectReference: {fileID: 0}
     - target: {fileID: 3201897623338328209, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -12.555
+      value: -12.854
       objectReference: {fileID: 0}
     - target: {fileID: 3201897623338328209, guid: a9b0910247a453240a77a939e94981c7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3049,9 +3149,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &669276576
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3081,6 +3183,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 1165791158916215156, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1196858972335103797, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1769974923961387775, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987847691625949953, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5844463341667664611, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
       propertyPath: m_Name
       value: Plot Large 1x1 (1)
@@ -3359,9 +3477,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &693491113
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3490,9 +3610,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &704605376
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3559,9 +3681,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &716051955
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3628,9 +3752,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &746084616
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3702,9 +3828,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &776378892
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4025,9 +4153,13 @@ PrefabInstance:
       value: Wheat Seed
       objectReference: {fileID: 0}
     - target: {fileID: 4817234039052943630, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 6795432714321856215, guid: feb62b849566a4cd28c3fdfe2bbfbed9, type: 3}
+    - target: {fileID: 4817234039052943630, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 6795432714321856215, guid: 39697c1d226d7439eb7ba98817d9087c, type: 3}
+      objectReference: {fileID: 4915645808781395560, guid: 0370d646105a74597beb5458dafc4f23, type: 3}
     - target: {fileID: 6311712614670430767, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.7113099
@@ -4131,9 +4263,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &858274863
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4290,9 +4424,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &898067703
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4773,9 +4909,13 @@ PrefabInstance:
       value: Eggplant Seed
       objectReference: {fileID: 0}
     - target: {fileID: 7264274217085115397, guid: 2a87111042d14cd4a941e9f63bba86f8, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 8959795966112416564, guid: 77fcad05d3f1748d79b2ae9d827033b6, type: 3}
+    - target: {fileID: 7264274217085115397, guid: 2a87111042d14cd4a941e9f63bba86f8, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 8959795966112416564, guid: 9a05c3795fd3345dc9bfa58745b337e7, type: 3}
+      objectReference: {fileID: 4975737163220989647, guid: 680f3872bfc32431e9c80614537ae2e5, type: 3}
     - target: {fileID: 7835853123126060840, guid: 2a87111042d14cd4a941e9f63bba86f8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5963101
@@ -4905,9 +5045,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1039162563
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5080,9 +5222,13 @@ PrefabInstance:
       value: Garlic Seed
       objectReference: {fileID: 0}
     - target: {fileID: 4443172434505078405, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 2166530276660252617, guid: 8f2d2377bda894e19ac404a869db8651, type: 3}
+    - target: {fileID: 4443172434505078405, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 2166530276660252617, guid: 883cc26a63314448d91dc90d7a1b0558, type: 3}
+      objectReference: {fileID: 8281525443702737129, guid: 733311954fdb04cfd8cc9ebb8f114c13, type: 3}
     - target: {fileID: 7197746965333425667, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.8393102
@@ -5181,9 +5327,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1137883442
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5443,9 +5591,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1173740711
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6020,9 +6170,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1286070008
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6206,9 +6358,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1308433467
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6436,6 +6590,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 5728892039476328509, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 7263739643844908999, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.89178
@@ -6627,9 +6785,13 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7804733203841744781, guid: 533264a766f880f4fb1d2cd40f82be47, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 7750396324088991447, guid: 43d09e924b8ab478fa57b7f090182b6f, type: 3}
+    - target: {fileID: 7804733203841744781, guid: 533264a766f880f4fb1d2cd40f82be47, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 7750396324088991447, guid: af0ea24f16e8c487bbb32a9d839a308b, type: 3}
+      objectReference: {fileID: 8620895599643635473, guid: bed860e23e491435c818152f80c60679, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6696,9 +6858,13 @@ PrefabInstance:
       value: Lettuce Seed
       objectReference: {fileID: 0}
     - target: {fileID: 5484378471928539846, guid: ea595659caf6b2f4dbd2203f37da1d9e, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 5933120404440523373, guid: cf4dfb996eef746d5b9f1832ce7b54a5, type: 3}
+    - target: {fileID: 5484378471928539846, guid: ea595659caf6b2f4dbd2203f37da1d9e, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 5933120404440523373, guid: 0a9751b9c9d3e418cac1c6d182171e62, type: 3}
+      objectReference: {fileID: 6953333564967973416, guid: 92fb459d430f441fdb9c74c46a4e00cd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6745,7 +6911,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1355785112
 Transform:
   m_ObjectHideFlags: 0
@@ -6816,9 +6982,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1372964027
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6885,9 +7053,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1376720809
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6962,9 +7132,13 @@ PrefabInstance:
       value: Corn Seed
       objectReference: {fileID: 0}
     - target: {fileID: 6382490428086601934, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 7095984043430476503, guid: ec5b9f6c0f58a44919824be292acb53a, type: 3}
+    - target: {fileID: 6382490428086601934, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 7095984043430476503, guid: 741453012dbf34f429b9e7e23f94b3f1, type: 3}
+      objectReference: {fileID: 3256675944024263874, guid: 0f50864a604d744c986414148fe057f8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7041,9 +7215,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1425947159
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7110,9 +7286,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1430143108
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7271,9 +7449,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1451550031
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7366,9 +7546,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1467040272
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7488,9 +7670,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1498926481
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7645,9 +7829,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1539636469
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7932,9 +8118,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1594781550
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8063,9 +8251,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1622790013
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8294,6 +8484,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 5728892039476328509, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 7263739643844908999, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.895844
@@ -8660,9 +8854,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1674250152
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8894,6 +9090,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 5728892039476328509, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
+      propertyPath: badChance
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7263739643844908999, guid: e420a9f2e82a99d4b9c1d47fd1463399, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.8997736
@@ -9207,9 +9407,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1880877098
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9533,9 +9735,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1894530780
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9610,9 +9814,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7320266633697533917, guid: a70cc996016f79c44abe31c7faecd44c, type: 3}
+      propertyPath: badFinalStage
+      value: 
+      objectReference: {fileID: 6665018190580076121, guid: db43f04db528848b29c24b3ce3412854, type: 3}
+    - target: {fileID: 7320266633697533917, guid: a70cc996016f79c44abe31c7faecd44c, type: 3}
       propertyPath: badHarvestCrop
       value: 
-      objectReference: {fileID: 6665018190580076121, guid: 696187fcd68534860a39e0689ed99428, type: 3}
+      objectReference: {fileID: 3087041959978858469, guid: 17e6b02fd399844dca7004eaa1d1ba0b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9987,9 +10195,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1937772714
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10109,9 +10319,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &1972274427
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10267,9 +10479,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &2023717090
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10432,9 +10646,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &2052792931
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10669,9 +10885,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d057b8fd5268c24893fc4c1b2b528b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanterTest
+  growOnStart: 0
   growing: 0
   progress: 0
   stage: 0
+  badChance: 0.1
 --- !u!65 &2071183541
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10947,6 +11165,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 568704259}
     m_Modifications:
+    - target: {fileID: 1165791158916215156, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1196858972335103797, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1769974923961387775, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4987847691625949953, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
+      propertyPath: badChance
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5844463341667664611, guid: b6cca549f71ca1d499e859f5d4a46add, type: 3}
       propertyPath: m_Name
       value: Plot Large 1x1
@@ -11219,7 +11453,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5695085950624016414, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.171
+      value: 1.458
       objectReference: {fileID: 0}
     - target: {fileID: 5695085950624016414, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
       propertyPath: m_LocalPosition.y

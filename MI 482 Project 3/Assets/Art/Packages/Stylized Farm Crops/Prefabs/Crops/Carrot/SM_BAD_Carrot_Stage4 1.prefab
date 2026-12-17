@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6017381033184224393}
   - component: {fileID: 3173423187810012077}
   - component: {fileID: 7160772129291386217}
+  - component: {fileID: -6385858779465288979}
   m_Layer: 0
   m_Name: SM_BAD_Carrot_Stage4 1
   m_TagString: Untagged
@@ -128,3 +129,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BadPlant
   isBad: 1
   value: 1
+--- !u!114 &-6385858779465288979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5225007190048359772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}

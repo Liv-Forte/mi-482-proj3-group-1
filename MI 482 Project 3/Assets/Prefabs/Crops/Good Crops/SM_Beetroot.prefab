@@ -81,6 +81,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a1443dc97050c2341b7da5499fcc296d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8233652442875952187}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a1443dc97050c2341b7da5499fcc296d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -556107947244746781}
   m_SourcePrefab: {fileID: 100100000, guid: a1443dc97050c2341b7da5499fcc296d, type: 3}
 --- !u!1 &6911154666925341573 stripped
 GameObject:
@@ -267,3 +270,17 @@ CapsuleCollider:
   m_Height: 0.51
   m_Direction: 1
   m_Center: {x: -0.0000039339066, y: 0.26, z: 0}
+--- !u!114 &-556107947244746781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6911154666925341573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1

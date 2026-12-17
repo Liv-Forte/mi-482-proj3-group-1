@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 365341046354816540}
   - component: {fileID: -7675839170517142144}
   - component: {fileID: 3013859078999511707}
+  - component: {fileID: -5222233644106645553}
   m_Layer: 0
   m_Name: SM_BAD_Garlic_Stage4 1
   m_TagString: Untagged
@@ -128,3 +129,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BadPlant
   isBad: 1
   value: 1
+--- !u!114 &-5222233644106645553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2166530276660252617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1631259070290018124}
   - component: {fileID: 8188685321727341309}
   - component: {fileID: -8600682646892563997}
+  - component: {fileID: -2831683196168557816}
   m_Layer: 0
   m_Name: SM_BAD_Beetroot_Stage4 1
   m_TagString: Untagged
@@ -128,3 +129,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BadPlant
   isBad: 1
   value: 1
+--- !u!114 &-2831683196168557816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 982797418299563673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d85cbaddbabf8646a5884486a3d8e95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FullCrop
+  harvestPosition: {fileID: 0}

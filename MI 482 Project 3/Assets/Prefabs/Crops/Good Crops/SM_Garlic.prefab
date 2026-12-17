@@ -81,6 +81,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75a3d172f7cd23c489ba67bd8363957a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3942960522852623102}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 75a3d172f7cd23c489ba67bd8363957a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3715828529328557813}
   m_SourcePrefab: {fileID: 100100000, guid: 75a3d172f7cd23c489ba67bd8363957a, type: 3}
 --- !u!1 &8281525443702737129 stripped
 GameObject:
@@ -102,7 +105,7 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
@@ -266,3 +269,17 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &3715828529328557813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8281525443702737129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e563141641874e9fa4e54a6425f115a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BadPlant
+  isBad: 0
+  value: 1
