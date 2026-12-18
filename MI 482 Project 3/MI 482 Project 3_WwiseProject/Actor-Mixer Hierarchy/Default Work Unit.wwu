@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{09B671FC-61BF-41B5-9682-79BE28F635B8}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{09B671FC-61BF-41B5-9682-79BE28F635B8}" PersistMode="Standalone">
+			<ChildrenList>
+				<BlendContainer Name="Ambience" ID="{31790875-0AC7-4866-A4C4-8E644609FBC2}" ShortID="399154476">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Ambience_Day" ID="{0BEA72F6-7A90-4DA0-9080-0F966CC96184}" ShortID="193258284">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893" ID="{C399473A-DB1D-4C4D-9EEF-9051F753E082}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="2699.108"/>
+										<Property Name="LoopBegin" Type="Real64" Value="3.20395833333333"/>
+										<Property Name="LoopEnd" Type="Real64" Value="57.4247916666667"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="72791927"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893" ID="{C399473A-DB1D-4C4D-9EEF-9051F753E082}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Ambience_Night" ID="{DC5B8DBC-29F8-4176-9D99-4626844157BE}" ShortID="878721011">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>39</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Temp outside ambience" ID="{CEB1BD72-5356-429F-B1AD-2DBFACCA41BF}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="3010.737"/>
+										<Property Name="LoopBegin" Type="Real64" Value="2.14982352941177"/>
+										<Property Name="LoopEnd" Type="Real64" Value="35.7680784313726"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Temp outside ambience.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="80174337"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Temp outside ambience" ID="{CEB1BD72-5356-429F-B1AD-2DBFACCA41BF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<BlendTrackList>
+						<BlendTrack Name="New Blend Track" ID="{766CC767-779A-435B-8C7D-95EBF1ECEDD6}" ShortID="833832786">
+							<PropertyList>
+								<Property Name="EnableCrossFading" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="LayerCrossFadeControlInput">
+									<ObjectRef Name="Time" ID="{F33A6AAB-97B5-405A-979B-98738239162E}" WorkUnitID="{5E6CEC44-3C1F-4C89-BC17-02F5D6906515}"/>
+								</Reference>
+							</ReferenceList>
+							<BlendTrackAssocList>
+								<BlendTrackAssoc>
+									<ItemRef Name="Ambience_Day" ID="{0BEA72F6-7A90-4DA0-9080-0F966CC96184}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>0</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>84.9146442821327</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+								<BlendTrackAssoc>
+									<ItemRef Name="Ambience_Night" ID="{DC5B8DBC-29F8-4176-9D99-4626844157BE}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>16.9309440624076</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>100</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+							</BlendTrackAssocList>
+						</BlendTrack>
+					</BlendTrackList>
+				</BlendContainer>
+				<RandomSequenceContainer Name="Footsteps" ID="{705BD5EF-A783-4D32-BA8E-ACB4D80D3B08}" ShortID="294953128">
+					<PropertyList>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>11</Value>
+							</ValueList>
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{70EB7B25-D586-4C9D-8093-86D262E0CE23}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="1"/>
+											<Property Name="Min" Type="Real64" Value="-1"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938" ID="{8C332DAD-31BF-40CB-A39D-FDE72C31AC66}" ShortID="630073856">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938" ID="{71E705E7-84DA-4937-993B-D91D4437EB68}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.201955882352941"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.201955882352941"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="994960286"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938" ID="{71E705E7-84DA-4937-993B-D91D4437EB68}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459" ID="{4B93F6F9-5630-4D35-8D61-C4EBB1F986A8}" ShortID="841620817">
+							<PropertyList>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459" ID="{547CAD32-02F2-4DB4-AED0-BEC8D3113715}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.194355392156863"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.151647875816994"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="207910663"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459" ID="{547CAD32-02F2-4DB4-AED0-BEC8D3113715}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928" ID="{CB7323FC-BB0F-4D9C-A673-32F51DBD2456}" ShortID="675460312">
+							<PropertyList>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928" ID="{B2A08C46-68B2-4177-8397-5CF7BAF3E279}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.145248366013072"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0764599673202615"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="528217643"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928" ID="{B2A08C46-68B2-4177-8397-5CF7BAF3E279}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318" ID="{9F8685F0-435B-455E-A168-61F3C7A47DB5}" ShortID="660911308">
+							<PropertyList>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318" ID="{5789A8B8-D58B-46FC-A378-61C46188D570}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0480277777777778"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="901159208"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318" ID="{5789A8B8-D58B-46FC-A378-61C46188D570}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257" ID="{A6F71FAD-4B57-43A0-8783-464093E957CD}" ShortID="114489431">
+							<PropertyList>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257" ID="{12AC9A3B-C7F6-42A6-8796-68EE830C18DA}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.247176470588235"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.0753700980392157"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.322546568627451"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="720241570"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257" ID="{12AC9A3B-C7F6-42A6-8796-68EE830C18DA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143" ID="{05199DC3-5EFC-4CEC-B62A-9730B6A048F9}" ShortID="377356377">
+							<PropertyList>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{5D539073-59A9-43C5-A432-CFC5F3CA5039}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{11FA11C1-1E6C-46B2-9A1F-D376619CA79F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143" ID="{143E9B07-FF7F-416A-B4A0-1E7EA1A182FA}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.161322712418301"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.161322712418301"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="58869781"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143" ID="{143E9B07-FF7F-416A-B4A0-1E7EA1A182FA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

@@ -12,6 +12,9 @@ public class PlanterTest : MonoBehaviour
     public int stage = 0;
     private GameObject crop;
     private bool watered = false;
+    private const float rotTime = 30f; // Seconds before a plant becomes a bad plant
+    private bool fullyGrown;
+    private float rotTimer;
 
     [Range(0f, 1f)] public float badChance = 0.25f; // chance crop will be bad
     private bool isBad; // true if bad              
@@ -51,6 +54,14 @@ public class PlanterTest : MonoBehaviour
 
     void Update()
     {
+        if (fullyGrown && !isBad)
+        {
+            rotTimer += Time.deltaTime;
+            if (rotTimer >= rotTime)
+                Rot();
+
+        }
+
         if (!growing)
             return;
 
@@ -78,6 +89,12 @@ public class PlanterTest : MonoBehaviour
 
             //crop = Instantiate(data.growthStages[stage], transform);
             crop = Instantiate(prefab, transform);
+
+            if (isFinalStage)
+            {
+                fullyGrown = true;
+                rotTimer = 0f;
+            }
 
             stage++;
         }
@@ -109,6 +126,8 @@ public class PlanterTest : MonoBehaviour
         watered = false;
         progress = 0;
         stage = 0;
+        fullyGrown = false;
+        rotTimer = 0f;
         Destroy(crop);
     }
 
@@ -118,5 +137,19 @@ public class PlanterTest : MonoBehaviour
         {
            BadPlantCounter.Remove(); 
         } 
+    }
+
+    // Turns a good plant into a bad plant
+    void Rot()
+    {
+        isBad = true;
+        BadPlantCounter.Add();
+
+        if (data != null && data.badFinalStage != null)
+        {
+            Destroy(crop);
+            crop = Instantiate(data.badFinalStage, transform);
+
+        }
     }
 }

@@ -3,7 +3,7 @@ using UnityEngine.AI;
 
 public class ZombieManager : MonoBehaviour
 {
-    public int badPlantCount;
+    [SerializeField] private  int badPlantCount;
     [SerializeField] private float spawnInterval = 5f;
     [SerializeField] private GameObject zombiePrefab;
     [SerializeField] private float radius = 20f;
@@ -17,6 +17,7 @@ public class ZombieManager : MonoBehaviour
 
     void Update()
     {
+        badPlantCount = BadPlantCounter.Count;
         _timer -= Time.deltaTime;
 
         if (_timer <= 0f)

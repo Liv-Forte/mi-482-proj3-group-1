@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F5C9F570-8674-4C81-AA28-CED441EA1ACB}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{F5C9F570-8674-4C81-AA28-CED441EA1ACB}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Ambience" ID="{1211969B-7A4B-4870-8815-9B58D48FEFFD}">
+					<ChildrenList>
+						<Action Name="" ID="{D0AFE73F-D062-463A-9260-BB91852D0255}" ShortID="933587271">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ambience" ID="{31790875-0AC7-4866-A4C4-8E644609FBC2}" WorkUnitID="{09B671FC-61BF-41B5-9682-79BE28F635B8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Footsteps" ID="{CBFDA8C3-21F1-496F-AEF7-B8976561C529}">
+					<ChildrenList>
+						<Action Name="" ID="{2D48D769-A4E3-46B7-BF70-2F47E3060123}" ShortID="1033067401">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps" ID="{705BD5EF-A783-4D32-BA8E-ACB4D80D3B08}" WorkUnitID="{09B671FC-61BF-41B5-9682-79BE28F635B8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

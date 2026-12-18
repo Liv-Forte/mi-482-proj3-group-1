@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
@@ -176,6 +177,7 @@ public class RagdollController : MonoBehaviour
                 rb.collisionDetectionMode = CollisionDetectionMode.ContinuousSpeculative;
                 SetVelocity(rb, inheritVelocity ? trackedVelocity : Vector3.zero);
                 rb.angularVelocity = Vector3.zero;
+                StartCoroutine(destroyZombie());
                 rb.WakeUp();
             }
             else
@@ -225,13 +227,17 @@ public class RagdollController : MonoBehaviour
         }
     }
 
+    private IEnumerator destroyZombie()
+    {
+        yield return new WaitForSeconds(5f);
+        Destroy(gameObject);
+    }
+
     private static void SetVelocity(Rigidbody rb, Vector3 v)
     {
         if (rb.isKinematic) return;
-#if UNITY_6000_0_OR_NEWER
+
         rb.linearVelocity = v;
-#else
-        rb.velocity = v;
-#endif
+
     }
 }

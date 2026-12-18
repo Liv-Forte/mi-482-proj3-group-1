@@ -8,6 +8,8 @@ public class StartButtonComponent : MonoBehaviour
 
     private Button button;
 
+    public float lifeTime = 60f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,6 +28,7 @@ public class StartButtonComponent : MonoBehaviour
             return;
         }
 
+        Destroy(sign, lifeTime);
 
         //button.clicked += DestroySign;
     }

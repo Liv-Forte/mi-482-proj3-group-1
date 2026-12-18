@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{5E6CEC44-3C1F-4C89-BC17-02F5D6906515}" SchemaVersion="119">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{5E6CEC44-3C1F-4C89-BC17-02F5D6906515}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Time" ID="{F33A6AAB-97B5-405A-979B-98738239162E}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>
