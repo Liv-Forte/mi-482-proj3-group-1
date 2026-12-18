@@ -70,7 +70,6 @@ public class NewDayNight : MonoBehaviour
                 yield break;
             }
 
-            Debug.Log(currentRTPCval);
             timeRTPC.SetGlobalValue(currentRTPCval);
 
             yield return new WaitForFixedUpdate();

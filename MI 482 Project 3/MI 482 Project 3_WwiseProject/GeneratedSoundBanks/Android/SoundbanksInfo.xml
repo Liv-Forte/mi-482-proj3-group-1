@@ -25,17 +25,41 @@
 				<GameParameter Id="2654366170" Name="Time"/>
 			</GameParameters>
 		</SoundBank>
-		<SoundBank Id="3269400684" Type="User" Language="SFX" Hash="{4849B441-BAF9-4F93-1453-516951211B09}">
+		<SoundBank Id="3269400684" Type="User" Language="SFX" Hash="{D126637D-C365-973C-94FD-D40820685E8E}">
 			<ShortName>EverythingBank</ShortName>
 			<Path>EverythingBank.bnk</Path>
 			<Media>
+				<File Id="58869781" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 3622-4143_68205150.wem</CachePath>
+				</File>
 				<File Id="72791927" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893.wav</ShortName>
-					<CachePath>SFX/ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893_164A743E.wem</CachePath>
+					<CachePath>SFX/ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893_93B98505.wem</CachePath>
 				</File>
 				<File Id="80174337" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Temp outside ambience.wav</ShortName>
-					<CachePath>SFX/Temp outside ambience_4A6135C6.wem</CachePath>
+					<CachePath>SFX/Temp outside ambience_237DDE56.wem</CachePath>
+				</File>
+				<File Id="207910663" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1016-1459_F050B5E4.wem</CachePath>
+				</File>
+				<File Id="528217643" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 1615-1928_2AB395F7.wem</CachePath>
+				</File>
+				<File Id="720241570" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2684-3257_3DDBF696.wem</CachePath>
+				</File>
+				<File Id="901159208" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 2136-2318_0202462D.wem</CachePath>
+				</File>
+				<File Id="994960286" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938.wav</ShortName>
+					<CachePath>SFX/ES_Footsteps, Human, Barefoot, Dirt, Walk, Distant - Epidemic Sound - 0495-0938_F9FAB004.wem</CachePath>
 				</File>
 			</Media>
 			<Events>
@@ -45,11 +69,21 @@
 						<MediaRef Id="80174337"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="3854155799" Name="Play_Footsteps">
+					<MediaRefs>
+						<MediaRef Id="58869781"/>
+						<MediaRef Id="207910663"/>
+						<MediaRef Id="528217643"/>
+						<MediaRef Id="720241570"/>
+						<MediaRef Id="901159208"/>
+						<MediaRef Id="994960286"/>
+					</MediaRefs>
+				</Event>
 			</Events>
 			<GameParameters>
 				<GameParameter Id="2654366170" Name="Time"/>
 			</GameParameters>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{9C125CED-9635-F8FC-9A31-07273499D027}</FileHash>
+	<FileHash>{6DCD7E66-1A47-1228-825B-D4D46687B9D9}</FileHash>
 </SoundBanksInfo>

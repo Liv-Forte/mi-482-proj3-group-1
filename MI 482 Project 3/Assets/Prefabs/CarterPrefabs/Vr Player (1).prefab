@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 2728211216957938592}
   - component: {fileID: 8994145351374718896}
   - component: {fileID: 548273041674768037}
+  - component: {fileID: 5831938046340819661}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Untagged
@@ -202,6 +203,35 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 1.12, z: 0}
+--- !u!114 &5831938046340819661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82895010033537643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c65e6236fc71b4d9b97aeb38e8dfc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootstepTracker
+  usingAnimationEvents: 0
+  footstepEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9f15cc9ab82fa4741ba8e65d936cf023, type: 2}
+  postObject: {fileID: 82895010033537643}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 1
+  raycastPoint: {fileID: 0}
+  raycastLength: 0
+  doMaterialChecks: 1
+  materialList: []
+  footstepDistance: 1.5
+  minMovedDistance: 0.5
+  speedMultiplier: 1
+  drawGizmos: 0
 --- !u!1 &561413469068883234
 GameObject:
   m_ObjectHideFlags: 0

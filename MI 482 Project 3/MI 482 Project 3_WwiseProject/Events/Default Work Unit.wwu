@@ -14,6 +14,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_Footsteps" ID="{CBFDA8C3-21F1-496F-AEF7-B8976561C529}">
+					<ChildrenList>
+						<Action Name="" ID="{2D48D769-A4E3-46B7-BF70-2F47E3060123}" ShortID="1033067401">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps" ID="{705BD5EF-A783-4D32-BA8E-ACB4D80D3B08}" WorkUnitID="{09B671FC-61BF-41B5-9682-79BE28F635B8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

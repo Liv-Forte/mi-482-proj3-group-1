@@ -445,6 +445,11 @@ Light:
   m_CorrespondingSourceObject: {fileID: 5786536820639120312, guid: 6d69a46de680ff9409c68598bfda90bd, type: 3}
   m_PrefabInstance: {fileID: 396023480}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &97440243 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4625024158967917317, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+  m_PrefabInstance: {fileID: 446259177}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &108841019
 Mesh:
   m_ObjectHideFlags: 0
@@ -1258,6 +1263,10 @@ PrefabInstance:
       propertyPath: m_IncludeLayers.m_Bits
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 617390875607158457, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1134370731099849039, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.82
@@ -1312,8 +1321,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4889146765526130638, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
       propertyPath: m_CameraYOffset
-      value: 0.7
+      value: 1.11
       objectReference: {fileID: 0}
+    - target: {fileID: 5831938046340819661, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: doMaterialChecks
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5831938046340819661, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: footstepDistance
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5831938046340819661, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: minMovedDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5831938046340819661, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: footstepEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 0cde2e3ee9110c049aab8ab6ada7a8e1, type: 2}
     - target: {fileID: 7523241598621050870, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -1365,13 +1390,55 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4625024158967917317, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 446259184}
+    - targetCorrespondingSourceObject: {fileID: 4625024158967917317, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 446259183}
   m_SourcePrefab: {fileID: 100100000, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
 --- !u!20 &446259178 stripped
 Camera:
   m_CorrespondingSourceObject: {fileID: 2186731184933223776, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
   m_PrefabInstance: {fileID: 446259177}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &446259183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97440243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c82b6cd3036270f47a93f5c0ea58e014, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAudioListener
+  isDefaultListener: 1
+  listenerId: 0
+--- !u!114 &446259184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97440243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46a7be7aa5cbe484192492fc277e1053, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
 --- !u!1001 &475211225
 PrefabInstance:
   m_ObjectHideFlags: 0
