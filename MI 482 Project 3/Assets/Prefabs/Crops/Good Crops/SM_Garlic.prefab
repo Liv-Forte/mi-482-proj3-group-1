@@ -68,6 +68,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Garlic
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 75a3d172f7cd23c489ba67bd8363957a, type: 3}
+      propertyPath: m_TagString
+      value: Garlic
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
