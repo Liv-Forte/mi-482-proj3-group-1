@@ -13,6 +13,9 @@ public class PlanterTest : MonoBehaviour
     private GameObject crop;
     private bool watered = false;
 
+    [Range(0f, 1f)] public float badChance = 0.25f; // chance crop will be bad
+    private bool isBad; // true if bad              
+
     void OnTriggerEnter(Collider other)
     {
         if (other.tag == "Water" && !watered && data != null && !growOnStart)
@@ -28,6 +31,13 @@ public class PlanterTest : MonoBehaviour
             return;
 
         data = other.gameObject.GetComponentInParent<CropTest>().GetData();
+
+        isBad = UnityEngine.Random.value < badChance; // has a chance to become a bad plant
+        if (isBad)
+        {
+            BadPlantCounter.Add();
+        }
+
         crop = Instantiate(data.growthStages[0], transform);
         Destroy(other.transform.parent.gameObject);
         if (growOnStart)
@@ -53,7 +63,22 @@ public class PlanterTest : MonoBehaviour
         if (Mathf.FloorToInt(progress / (data.growTime / (data.growthStages.Count - 1))) >= stage)
         {
             Destroy(crop);
-            crop = Instantiate(data.growthStages[stage], transform);
+
+            GameObject prefab = data.growthStages[stage];
+            bool isFinalStage = stage == data.growthStages.Count - 1;
+            if (isBad && isFinalStage && data.badFinalStage != null)
+            {
+                prefab = data.badFinalStage;
+            }
+
+            Debug.Log("Spawning stage " + stage + " of " + (data.growthStages.Count - 1) +
+            " | isBad=" + isBad + " | isFinal=" + isFinalStage +
+            " | badFinalStage=" + (data.badFinalStage == null ? "EMPTY" : data.badFinalStage.name) +
+            " | using: " + prefab.name);
+
+            //crop = Instantiate(data.growthStages[stage], transform);
+            crop = Instantiate(prefab, transform);
+
             stage++;
         }
     }
@@ -63,12 +88,35 @@ public class PlanterTest : MonoBehaviour
         if (data == null)
             return;
 
-        Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
+        // Previous code I didn't want to delete:
+        // Instantiate(data.harvestCrop, pos.transform.position, Quaternion.identity);
+
+        // 90% chance that it will be a bad crop instead of a good crop
+        GameObject prefab = (isBad && data.badHarvestCrop != null)
+            ? data.badHarvestCrop
+            : data.harvestCrop;
+
+        Instantiate(prefab, pos.transform.position, Quaternion.identity);
+
+        if (isBad)
+        {
+            BadPlantCounter.Remove();
+        }  
+        isBad = false;
+
         data = null;
         growing = false;
         watered = false;
         progress = 0;
         stage = 0;
         Destroy(crop);
+    }
+
+    void OnDestroy()
+    {
+        if (data != null && isBad)
+        {
+           BadPlantCounter.Remove(); 
+        } 
     }
 }
