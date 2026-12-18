@@ -42,6 +42,7 @@
 
 > &nbsp;
 > Jae - nope \Lexi - nope\
+> Carter - None
 > 
 > &nbsp;
  
@@ -51,7 +52,7 @@
 
 > &nbsp;
 > Jae - some help from the Google search AI while trying to resolve a corrupted terrain file \ Lexi - Google search AI was used for a basic idea of the Quota manager. Copilot was used to help troubleshoot any issues that I was confused about. Any AI for code is mentioned in the code files. \
-> 
+>  Carter - Claude for ragdoll effect
 > &nbsp;
  
 
@@ -62,6 +63,7 @@
 > Jae - only the unity forums and stack exchange \ Lexi - Unity Forums for refreshers and some code. \
 > UI Windows - https://www.youtube.com/watch?v=XJRxGHENrjc
 > Alpha Day/Night - https://www.youtube.com/watch?v=L4t2c1_Szdk
+> Carter- None
 > &nbsp;
  
 
@@ -70,7 +72,7 @@
 
 > &nbsp;
 > Jae - my terrain file got deleted due to a git issue at one point, and motion sickness made it hard to test at times \ Lexi - Had an issue getting the UI buttons to function properly and to work when poked, too.
-> 
+> Carter - Getting the AI to work properly
 > &nbsp;
  
 
