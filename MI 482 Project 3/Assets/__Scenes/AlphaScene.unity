@@ -8854,6 +8854,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Person Activated
       objectReference: {fileID: 0}
+    - target: {fileID: 4395875136541295360, guid: fbcab98fdc571494cb1e45215289c60f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8771360410767197162, guid: fbcab98fdc571494cb1e45215289c60f, type: 3}
       propertyPath: target
       value: 

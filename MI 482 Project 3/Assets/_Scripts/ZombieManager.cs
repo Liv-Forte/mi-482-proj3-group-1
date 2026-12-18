@@ -17,7 +17,7 @@ public class ZombieManager : MonoBehaviour
 
     void Update()
     {
-        //badPlantCount = BadPlantCounter.Count;
+        badPlantCount = BadPlantCounter.Count;
         _timer -= Time.deltaTime;
 
         if (_timer <= 0f)
