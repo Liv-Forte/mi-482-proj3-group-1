@@ -3740,7 +3740,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8503624971692028615, guid: 02d7fc0fc580ce54f88facb3a9978a33, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 02d7fc0fc580ce54f88facb3a9978a33, type: 3}
 --- !u!4 &1665395679 stripped
 Transform:
