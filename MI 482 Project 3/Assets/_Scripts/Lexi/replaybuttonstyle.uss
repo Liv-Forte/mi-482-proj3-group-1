@@ -1,0 +1,16 @@
+:root {
+}
+
+.buttonstyle {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgb(28, 144, 36);
+    transition-duration: 0.5s;
+}
+
+.buttonstyle:hover {
+    background-color: rgb(33, 171, 44);
+    scale: 1.03 1.03 1.03;
+}

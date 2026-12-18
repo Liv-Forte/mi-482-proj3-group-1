@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Scripts/Lexi/buttonstyle1.uss?fileID=7433441132597879392&amp;guid=1177386ade447914da092592bb05ba6f&amp;type=3#buttonstyle1"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(174, 110, 42);">
+        <ui:Label text="Welcome to" style="font-size: 50px; -unity-text-align: upper-center;"/>
+        <ui:Label text="Haunted Harvest" style="font-size: 50px; -unity-font-style: bold; color: rgb(51, 1, 91); -unity-text-align: upper-center;"/>
+        <ui:Label text="Your goal is to survive in this cabin and raise enough crops to submit to the quota. You must plant the seeds provided and make sure they are being watered. There is a chance for a seed to be corrupted. You won&apos;t find out until it is fully grown and mysterious monsters come about. Are you prepared?" style="height: 221px; white-space: normal; font-size: 25px; -unity-text-align: upper-center; flex-wrap: wrap;"/>
+    </ui:VisualElement>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(174, 110, 42);">
+        <ui:Button text="I&apos;m Ready" enabled="true" name="Button" class="buttonstyle" style="border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px; font-size: 35px;"/>
+    </ui:VisualElement>
+</ui:UXML>

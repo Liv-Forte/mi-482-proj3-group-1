@@ -24,7 +24,16 @@
 **3. Are there any assets used that you didn't create yourself?**   
 
 > &nbsp;
-><i>(art, music, etc. Just tell us where you got it, link it here)</i>   
+> Terrain layout - https://assetstore.unity.com/packages/3d/environments/rocks-and-terrains-pack-low-poly-281733 \
+> Mesh to terrain conversion script - https://discussions.unity.com/t/free-object2terrain-updated-for-unity-6-with-terrain-cleanup-and-raw-export/1737616 \
+> Ground textures - https://assetstore.unity.com/packages/2d/textures-materials/floors/outdoor-ground-textures-12555 \
+> Basket model - https://assetstore.unity.com/packages/3d/props/interior/3d-model-pack-baskets-157025 \
+> The Shed - https://assetstore.unity.com/packages/3d/environments/urban/the-shed-10303 \
+> Tool models - https://assetstore.unity.com/packages/3d/props/tools/gardening-tools-pack-26-pbr-objects-183477 \
+> Crop models - https://assetstore.unity.com/packages/3d/vegetation/plants/stylized-farm-crops-ultimate-low-poly-asset-pack-375252 \
+> Automated collider generation script (used on watering can) - https://github.com/rorygames/VHACD \
+> Tree models - https://assetstore.unity.com/packages/3d/vegetation/trees/poly-low-trees-pack-free-204089 \
+> 
 > &nbsp;
  
 
@@ -32,7 +41,8 @@
 **4. Did you receive help from anyone outside this class or from anyone in this class that is not in a group with you?**   
 
 > &nbsp;
-><i>(list their names and what they helped with)</i>   
+> Jae - nope \
+> 
 > &nbsp;
  
 
@@ -40,7 +50,8 @@
 **5. Did you get help from any AI Code Assistants?**   
 
 > &nbsp;
-><i>(Including things like Chat-GPT, Copilot, etc. Tell us which .cs file to look in for the citation, share your prompt, and describe what you learned)</i>   
+> Jae - some help from the Google search AI while trying to resolve a corrupted terrain file \
+> 
 > &nbsp;
  
 
@@ -48,7 +59,8 @@
 **6. Did you get help from any online websites, videos, or tutorials?**   
 
 > &nbsp;
-><i>(link them here)</i>   
+> Jae - only the unity forums and stack exchange \
+> 
 > &nbsp;
  
 
@@ -56,7 +68,8 @@
 **7. What trouble did you have with this project?**   
 
 > &nbsp;
-><i>(Even if you didn't complete the project, you can still get partial credit if you tell us about why it's incomplete.)</i>   
+> Jae - my terrain file got deleted due to a git issue at one point, and motion sickness made it hard to test at times \
+> 
 > &nbsp;
  
 
