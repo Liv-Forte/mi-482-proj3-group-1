@@ -20,6 +20,11 @@ public class DepositZone : MonoBehaviour
             return;
         }*/
 
+        if (target.CompareTag("trashable"))
+        {
+            return;
+        }
+
         var grab = target.GetComponent<XRGrabInteractable>();
 
         if (grab != null && grab.isSelected)
