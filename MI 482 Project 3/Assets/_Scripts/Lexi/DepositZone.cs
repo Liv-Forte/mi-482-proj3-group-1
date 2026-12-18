@@ -12,6 +12,10 @@ public class DepositZone : MonoBehaviour
 
     private void OnTriggerEnter(Collider plant)
     {
+        XRGrabInteractable grab = plant.GetComponent<XRGrabInteractable>();
+        if (grab == null)
+            return;
+
         var rb = plant.GetComponent<Rigidbody>();
         GameObject target = rb != null ? rb.gameObject : plant.gameObject;
 
@@ -24,8 +28,6 @@ public class DepositZone : MonoBehaviour
         {
             return;
         }
-
-        var grab = target.GetComponent<XRGrabInteractable>();
 
         if (grab != null && grab.isSelected)
         {
@@ -49,7 +51,7 @@ public class DepositZone : MonoBehaviour
         else if (target.CompareTag("Garlic"))
         {
             //collection += 3;
-            QuotaManager.Instance.collected ++;
+            QuotaManager.Instance.collected++;
 
             Destroy(target);
         }
