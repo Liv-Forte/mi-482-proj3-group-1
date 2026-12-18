@@ -50,10 +50,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavMeshFollower
   target: {fileID: 0}
-  stoppingDistance: 1.24
+  stoppingDistance: 0.64
   repathInterval: 0.32
   faceTargetWhenStopped: 1
   faceTurnSpeed: 5
+  attackRange: 0.7
+  damageAmount: 1
+  ignoreHeightForRange: 1
 --- !u!65 &2458084892488630055
 BoxCollider:
   m_ObjectHideFlags: 0
