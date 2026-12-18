@@ -15,10 +15,10 @@ public class DepositZone : MonoBehaviour
         var rb = plant.GetComponent<Rigidbody>();
         GameObject target = rb != null ? rb.gameObject : plant.gameObject;
 
-        if (!target.CompareTag("healthy"))
+        /*if (!target.CompareTag("healthy"))
         {
             return;
-        }
+        }*/
 
         var grab = target.GetComponent<XRGrabInteractable>();
 
@@ -27,7 +27,32 @@ public class DepositZone : MonoBehaviour
             return;
         }
 
-        collection++;
+        if (target.CompareTag("Pumpkin"))
+        {
+            if(collection == 0)
+            {
+                collection += 3;
+            }
+
+            QuotaManager.Instance.collected = collection;
+
+            Destroy(target);
+        }
+        else if (target.CompareTag("Corn"))
+        {
+            collection += 2;
+            QuotaManager.Instance.collected = collection;
+
+            Destroy(target);
+        }
+        else if (target.CompareTag("Garlic"))
+        {
+            collection++;
+            QuotaManager.Instance.collected = collection;
+
+            Destroy(target);
+        }
+
         QuotaManager.Instance.collected = collection;
 
         Destroy(target);
