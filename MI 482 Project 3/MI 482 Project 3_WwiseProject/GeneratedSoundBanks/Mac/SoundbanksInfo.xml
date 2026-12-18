@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{D326F752-7CA2-0A14-FDB1-63ECE89D0199}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{4A8DBF7C-2BDE-48C2-A048-7675761B33AE}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -21,11 +21,35 @@
 			<Busses>
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
+			<GameParameters>
+				<GameParameter Id="2654366170" Name="Time"/>
+			</GameParameters>
 		</SoundBank>
-		<SoundBank Id="3269400684" Type="User" Language="SFX" Hash="{CD9A7DBA-40F9-8115-3A6E-7501E2EAB347}">
+		<SoundBank Id="3269400684" Type="User" Language="SFX" Hash="{4849B441-BAF9-4F93-1453-516951211B09}">
 			<ShortName>EverythingBank</ShortName>
 			<Path>EverythingBank.bnk</Path>
+			<Media>
+				<File Id="72791927" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893.wav</ShortName>
+					<CachePath>SFX/ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893_164A743E.wem</CachePath>
+				</File>
+				<File Id="80174337" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Temp outside ambience.wav</ShortName>
+					<CachePath>SFX/Temp outside ambience_4A6135C6.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="278617630" Name="Play_Ambience">
+					<MediaRefs>
+						<MediaRef Id="72791927"/>
+						<MediaRef Id="80174337"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+			<GameParameters>
+				<GameParameter Id="2654366170" Name="Time"/>
+			</GameParameters>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{416AF869-F6E1-16DC-08F4-3D7251C95B68}</FileHash>
+	<FileHash>{3E8E7187-9970-DE28-FF43-3DEB3FF9F577}</FileHash>
 </SoundBanksInfo>

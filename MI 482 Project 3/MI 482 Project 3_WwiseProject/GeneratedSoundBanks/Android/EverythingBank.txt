@@ -1,0 +1,10 @@
+Event	ID	Name			Wwise Object Path	Notes
+	278617630	Play_Ambience			\Default Work Unit\Play_Ambience	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2654366170	Time			\Default Work Unit\Time	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	72791927	Ambience_Day	C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\MI 482 Project 3_WwiseProject\.cache\Android\SFX\ES_Ambience, Alpine, Mountain, Light Wind, Distant River, Calm, Muttas Murajl - Epidemic Sound - 26560-86893_164A743E.wem		\Actor-Mixer Hierarchy\Default Work Unit\Ambience\Ambience_Day		11584080
+	80174337	Ambience_Night	C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\MI 482 Project 3_WwiseProject\.cache\Android\SFX\Temp outside ambience_4A6135C6.wem		\Actor-Mixer Hierarchy\Default Work Unit\Ambience\Ambience_Night		7322256
+
