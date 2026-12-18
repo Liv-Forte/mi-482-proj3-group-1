@@ -10,6 +10,9 @@ TagManager:
   - Harvester
   - Water
   - healthy
+  - Pumpkin
+  - Corn
+  - Garlic
   layers:
   - Default
   - TransparentFX

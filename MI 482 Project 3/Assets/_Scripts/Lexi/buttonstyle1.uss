@@ -1,0 +1,12 @@
+:root {
+}
+
+.buttonstyle {
+    transition-duration: 0.5s;
+    background-color: rgb(149, 4, 4);
+}
+
+.buttonstyle:hover {
+    scale: 1.03 1.03 1.03;
+    background-color: rgb(179, 5, 5);
+}
