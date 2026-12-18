@@ -171,10 +171,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Person Activated
       objectReference: {fileID: 0}
-    - target: {fileID: 4395875136541295360, guid: fbcab98fdc571494cb1e45215289c60f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8771360410767197162, guid: fbcab98fdc571494cb1e45215289c60f, type: 3}
       propertyPath: target
       value: 
@@ -1282,6 +1278,14 @@ PrefabInstance:
     - target: {fileID: 1931861197142797309, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2464547045604504192, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1417500008}
+    - target: {fileID: 2464547045604504192, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadScene
       objectReference: {fileID: 0}
     - target: {fileID: 2728211216957938592, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
       propertyPath: m_Enabled
@@ -3549,6 +3553,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0c4144d66d234514badcb880684bcde9, type: 3}
+--- !u!114 &1417500008 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8592063079932653122, guid: 0c4144d66d234514badcb880684bcde9, type: 3}
+  m_PrefabInstance: {fileID: 1417500007}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b6fb711e9e04604e97a75009a000725, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReloadScene
 --- !u!1 &1422933590
 GameObject:
   m_ObjectHideFlags: 0
