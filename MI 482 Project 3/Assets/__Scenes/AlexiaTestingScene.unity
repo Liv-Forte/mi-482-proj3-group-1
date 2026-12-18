@@ -2267,6 +2267,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2859211016014946095, guid: 02d7fc0fc580ce54f88facb3a9978a33, type: 3}
+      propertyPath: m_PokeCollider
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6281258283260477038, guid: 02d7fc0fc580ce54f88facb3a9978a33, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.456
