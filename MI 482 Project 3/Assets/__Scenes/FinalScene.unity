@@ -266,7 +266,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
-  seedPrefab: {fileID: 0}
+  seedPrefab: {fileID: 15369094}
 --- !u!1 &27715398
 GameObject:
   m_ObjectHideFlags: 0
@@ -705,7 +705,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
-  seedPrefab: {fileID: 0}
+  seedPrefab: {fileID: 142308008}
 --- !u!4 &155315912 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3442553064814015808, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
@@ -2925,7 +2925,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
-  seedPrefab: {fileID: 0}
+  seedPrefab: {fileID: 1241083564}
 --- !u!1001 &1273753186
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4348,7 +4348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
-  seedPrefab: {fileID: 0}
+  seedPrefab: {fileID: 1801896000}
 --- !u!4 &1803505555 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5695085950624016414, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
