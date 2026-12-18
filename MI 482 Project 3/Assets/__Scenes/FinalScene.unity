@@ -2936,7 +2936,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: dayTimer
-      value: 60
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: sunLight
@@ -2948,7 +2948,7 @@ PrefabInstance:
       objectReference: {fileID: 1017993928}
     - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: nightTimer
-      value: 120
+      value: 180
       objectReference: {fileID: 0}
     - target: {fileID: 5816079037562051094, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: m_LocalPosition.x
