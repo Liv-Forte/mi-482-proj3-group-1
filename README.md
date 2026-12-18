@@ -1,8 +1,8 @@
 # MI 482 Fall 2026 **Haunted Harvest** - ReadMe File
 
-#### Author: *Replace this with your name*
+#### Author: Jae Kittell, Carter Lynn, Liv Forte, Lexi Crispin
 
-##### Modified: *2026-09-01*
+##### Modified: *2026-12-18*
 
 
 **1. What are the controls to your project? How do we play?**   
@@ -43,7 +43,8 @@
 > &nbsp;
 > Jae - nope \
 > Lexi - nope\
-> Carter - None
+> Carter - nope \
+> Liv - nope 
 > 
 > &nbsp;
  
@@ -54,7 +55,8 @@
 > &nbsp;
 > Jae - some help from the Google search AI for troubleshooting corrupted files, but no code or assets \ 
 > Lexi - Google search AI was used for a basic idea of the Quota manager. Copilot was used to help troubleshoot any issues that I was confused about. Any AI for code is mentioned in the code files. \
->  Carter - Claude for ragdoll effect
+> Carter - Claude for ragdoll effect \
+> Liv - Claude for some help with code troubleshooting issues when I was stuck.
 > &nbsp;
  
 
@@ -67,6 +69,7 @@
 > UI Windows - https://www.youtube.com/watch?v=XJRxGHENrjc
 > Alpha Day/Night - https://www.youtube.com/watch?v=L4t2c1_Szdk
 > Carter- None
+> Liv - A couple for reference that I have cited in my code.
 > &nbsp;
  
 
@@ -77,7 +80,6 @@
 > Jae - my terrain file got deleted due to a git issue at one point losing many hours of work, and motion sickness made it hard to test at times \
 > Lexi - Had an issue getting the UI buttons to function properly and to work when poked, too. \
 > Carter - Getting the AI to work properly \
-> 
 > &nbsp;
  
 
