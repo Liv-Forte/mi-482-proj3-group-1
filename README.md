@@ -8,15 +8,13 @@
 **1. What are the controls to your project? How do we play?**   
 
 > &nbsp;
-><i>(for projects, list all controls. for tutorials, just list any added controls for enhancements)</i>   
+>Left joystick to move. Right joystick to rotate. Grab with trigger on either hand. Take seeds, plant them in a garden plot, tip the watering can over them to start growing, and harvest with the sickle once they're grown. Sometimes plants will attract zombies, and you must fight them off with your sickle while placing enough good plants into the bin to complete the day.
 > &nbsp;
- 
-
 
 **2. What special features should we note and how can we use them?**   
 
 > &nbsp;
-><i>(If you don't tell us how to experience them, we could easily miss them.)</i>   
+>Fighting zombies that spawn based on how much you're planting and how unlucky you are, a full farming system with multiple tools with unique interactions, and a gameplay look with exponentially increasing difficulty!
 > &nbsp;
  
 
@@ -33,7 +31,9 @@
 > Crop models - https://assetstore.unity.com/packages/3d/vegetation/plants/stylized-farm-crops-ultimate-low-poly-asset-pack-375252 \
 > Automated collider generation script (used on watering can) - https://github.com/rorygames/VHACD \
 > Tree models - https://assetstore.unity.com/packages/3d/vegetation/trees/poly-low-trees-pack-free-204089 \
-> 
+> Crate - https://assetstore.unity.com/packages/3d/props/furniture/large-wooden-crate-72305 \
+> The zombie was made by Julia Egbert for the game Aslau \
+> Skybox - https://assetstore.unity.com/packages/2d/textures-materials/sky/stylized-skyboxes-free-302248 
 > &nbsp;
  
 
@@ -41,7 +41,8 @@
 **4. Did you receive help from anyone outside this class or from anyone in this class that is not in a group with you?**   
 
 > &nbsp;
-> Jae - nope \Lexi - nope\
+> Jae - nope \
+> Lexi - nope\
 > Carter - None
 > 
 > &nbsp;
@@ -51,7 +52,8 @@
 **5. Did you get help from any AI Code Assistants?**   
 
 > &nbsp;
-> Jae - some help from the Google search AI while trying to resolve a corrupted terrain file \ Lexi - Google search AI was used for a basic idea of the Quota manager. Copilot was used to help troubleshoot any issues that I was confused about. Any AI for code is mentioned in the code files. \
+> Jae - some help from the Google search AI for troubleshooting corrupted files, but no code or assets \ 
+> Lexi - Google search AI was used for a basic idea of the Quota manager. Copilot was used to help troubleshoot any issues that I was confused about. Any AI for code is mentioned in the code files. \
 >  Carter - Claude for ragdoll effect
 > &nbsp;
  
@@ -60,7 +62,8 @@
 **6. Did you get help from any online websites, videos, or tutorials?**   
 
 > &nbsp;
-> Jae - only the unity forums and stack exchange \ Lexi - Unity Forums for refreshers and some code. \
+> Jae - only the unity forums and stack exchange \
+> Lexi - Unity Forums for refreshers and some code. \
 > UI Windows - https://www.youtube.com/watch?v=XJRxGHENrjc
 > Alpha Day/Night - https://www.youtube.com/watch?v=L4t2c1_Szdk
 > Carter- None
@@ -71,8 +74,10 @@
 **7. What trouble did you have with this project?**   
 
 > &nbsp;
-> Jae - my terrain file got deleted due to a git issue at one point, and motion sickness made it hard to test at times \ Lexi - Had an issue getting the UI buttons to function properly and to work when poked, too.
-> Carter - Getting the AI to work properly
+> Jae - my terrain file got deleted due to a git issue at one point losing many hours of work, and motion sickness made it hard to test at times \
+> Lexi - Had an issue getting the UI buttons to function properly and to work when poked, too. \
+> Carter - Getting the AI to work properly \
+> 
 > &nbsp;
  
 
@@ -80,7 +85,7 @@
 **8. Is there anything else we should know?**   
 
 > &nbsp;
->*No answer given.*
+> Hi, Jae here! Y'all should check out both the 'mesh to terrain conversion script' and 'automated collider generation script' that were mentioned above! They're incredibly cool and I just wanted to share :D
 > &nbsp;
  
 
