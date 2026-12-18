@@ -1,0 +1,17 @@
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\GAToUnityCallbacks.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroEnd.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroHeaderBegin.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroSourceBegin.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAApplication.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAConfiguration.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGADebug.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAEvents.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAInput.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboard.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboardCallbacks.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGATypes.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAVersion.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGACallbacks.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAConfigurationCallbacks.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAKeyEventCallbacks.h
+C:\Git Projects\MI 482\Farm\mi-482-proj3-group-1\MI 482 Project 3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAMotionEventCallbacks.h

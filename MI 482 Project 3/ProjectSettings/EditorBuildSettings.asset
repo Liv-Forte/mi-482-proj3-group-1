@@ -5,6 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/__Scenes/Jae Test 1.unity
+    guid: 3e1ae4b7415c0b6478e1a9afb215649e
   - enabled: 0
     path: Assets/__Scenes/SampleScene.unity
     guid: 55daccc09a3b69647bbab145b54a3ab3
