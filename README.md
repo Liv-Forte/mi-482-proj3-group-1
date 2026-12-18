@@ -1,4 +1,4 @@
-# MI 482 Fall 2026 **Replace this Project Name** - ReadMe File
+# MI 482 Fall 2026 **Haunted Harvest** - ReadMe File
 
 #### Author: *Replace this with your name*
 
@@ -41,7 +41,7 @@
 **4. Did you receive help from anyone outside this class or from anyone in this class that is not in a group with you?**   
 
 > &nbsp;
-> Jae - nope \
+> Jae - nope \Lexi - nope\
 > 
 > &nbsp;
  
@@ -50,7 +50,7 @@
 **5. Did you get help from any AI Code Assistants?**   
 
 > &nbsp;
-> Jae - some help from the Google search AI while trying to resolve a corrupted terrain file \
+> Jae - some help from the Google search AI while trying to resolve a corrupted terrain file \ Lexi - Google search AI was used for a basic idea of the Quota manager. Copilot was used to help troubleshoot any issues that I was confused about. Any AI for code is mentioned in the code files. \
 > 
 > &nbsp;
  
@@ -59,8 +59,9 @@
 **6. Did you get help from any online websites, videos, or tutorials?**   
 
 > &nbsp;
-> Jae - only the unity forums and stack exchange \
-> 
+> Jae - only the unity forums and stack exchange \ Lexi - Unity Forums for refreshers and some code. \
+> UI Windows - https://www.youtube.com/watch?v=XJRxGHENrjc
+> Alpha Day/Night - https://www.youtube.com/watch?v=L4t2c1_Szdk
 > &nbsp;
  
 
@@ -68,7 +69,7 @@
 **7. What trouble did you have with this project?**   
 
 > &nbsp;
-> Jae - my terrain file got deleted due to a git issue at one point, and motion sickness made it hard to test at times \
+> Jae - my terrain file got deleted due to a git issue at one point, and motion sickness made it hard to test at times \ Lexi - Had an issue getting the UI buttons to function properly and to work when poked, too.
 > 
 > &nbsp;
  
