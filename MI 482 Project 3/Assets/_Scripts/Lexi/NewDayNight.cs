@@ -12,6 +12,12 @@ public class NewDayNight : MonoBehaviour
     public float dayTimer;
     public float nightTimer;
 
+    public Material dayBox;
+    public Material nightBox;
+
+    public Color dayFog;
+    public Color nightFog;
+
     public AK.Wwise.RTPC timeRTPC;
     public float changePerSecond = 10;
     private float currentRTPCval = 0;
@@ -29,11 +35,15 @@ public class NewDayNight : MonoBehaviour
         {
             sunLight.enabled = true;
             moonLight.enabled = false;
+            RenderSettings.fogColor = dayFog;
+            RenderSettings.skybox = dayBox;
             StartCoroutine(SoundOverTime(true));
             yield return new WaitForSeconds(dayTimer);
 
             sunLight.enabled = false;
             moonLight.enabled = true;
+            RenderSettings.fogColor = nightFog;
+            RenderSettings.skybox = nightBox;
             StartCoroutine(SoundOverTime(false));
             yield return new WaitForSeconds(nightTimer);
         }

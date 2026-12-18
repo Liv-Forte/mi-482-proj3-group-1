@@ -48,6 +48,10 @@ MonoBehaviour:
   moonLight: {fileID: 0}
   dayTimer: 30
   nightTimer: 60
+  dayBox: {fileID: 2100000, guid: 90e06275be8d5fb4a967c0b796a0c439, type: 2}
+  nightBox: {fileID: 2100000, guid: 5c171a495e30306418570cfc2e869b87, type: 2}
+  dayFog: {r: 0.32941177, g: 0.32941177, b: 0.32941177, a: 0}
+  nightFog: {r: 0.1254902, g: 0.12156863, b: 0.1882353, a: 0}
   timeRTPC:
     idInternal: 0
     valueGuidInternal: 

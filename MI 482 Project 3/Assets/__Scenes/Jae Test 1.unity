@@ -15,7 +15,7 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.4490565, g: 0.4490565, b: 0.4490565, a: 1}
+  m_FogColor: {r: 0.3283019, g: 0.3283019, b: 0.3283019, a: 1}
   m_FogMode: 3
   m_FogDensity: 0.01
   m_LinearFogStart: 0
@@ -23,10 +23,10 @@ RenderSettings:
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
-  m_AmbientIntensity: 0.3
+  m_AmbientIntensity: 0.5
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.35686275, g: 0.35686275, b: 0.35686275, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 90e06275be8d5fb4a967c0b796a0c439, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 10
@@ -876,6 +876,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: SunLight
       objectReference: {fileID: 0}
+    - target: {fileID: 543775320422894689, guid: 6d69a46de680ff9409c68598bfda90bd, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5786536820639120312, guid: 6d69a46de680ff9409c68598bfda90bd, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8490566
+      objectReference: {fileID: 0}
+    - target: {fileID: 5786536820639120312, guid: 6d69a46de680ff9409c68598bfda90bd, type: 3}
+      propertyPath: m_Color.g
+      value: 0.8490566
+      objectReference: {fileID: 0}
+    - target: {fileID: 5786536820639120312, guid: 6d69a46de680ff9409c68598bfda90bd, type: 3}
+      propertyPath: m_Color.r
+      value: 0.8490566
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1541,9 +1557,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2834453766248402768, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
+      propertyPath: m_Color.b
+      value: 0.381132
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834453766248402768, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
+      propertyPath: m_Color.g
+      value: 0.3714492
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834453766248402768, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
+      propertyPath: m_Color.r
+      value: 0.20926301
+      objectReference: {fileID: 0}
     - target: {fileID: 4903240388066420258, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
       propertyPath: m_Name
       value: MoonLight
+      objectReference: {fileID: 0}
+    - target: {fileID: 4903240388066420258, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5330945614643368649, guid: eea023b2f7d589c40b73e1693372f5cf, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1864,10 +1896,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
-      propertyPath: dayTimer
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: sunLight
       value: 
       objectReference: {fileID: 76557477}
@@ -1875,18 +1903,6 @@ PrefabInstance:
       propertyPath: moonLight
       value: 
       objectReference: {fileID: 727951813}
-    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
-      propertyPath: nightTimer
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
-      propertyPath: changePerSecond
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 683551229241210691, guid: e65db38123294734db27e2c285b08227, type: 3}
-      propertyPath: timeRTPC.WwiseObjectReference
-      value: 
-      objectReference: {fileID: 11400000, guid: c1e4a169286a49642ba9f32eb782503c, type: 2}
     - target: {fileID: 5816079037562051094, guid: e65db38123294734db27e2c285b08227, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.46193
