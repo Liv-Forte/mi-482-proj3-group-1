@@ -1,6 +1,6 @@
-using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine;
 
 //Google AI Overview helped with making the enumerator functional so the whole routine works for the game.
 
@@ -11,6 +11,10 @@ public class NewDayNight : MonoBehaviour
 
     public float dayTimer;
     public float nightTimer;
+
+    public AK.Wwise.RTPC timeRTPC;
+    public float changePerSecond = 10;
+    private float currentRTPCval = 0;
 
     void Start()
     {
@@ -25,11 +29,41 @@ public class NewDayNight : MonoBehaviour
         {
             sunLight.enabled = true;
             moonLight.enabled = false;
+            StartCoroutine(SoundOverTime(true));
             yield return new WaitForSeconds(dayTimer);
 
             sunLight.enabled = false;
             moonLight.enabled = true;
+            StartCoroutine(SoundOverTime(false));
             yield return new WaitForSeconds(nightTimer);
+        }
+    }
+
+    IEnumerator SoundOverTime(bool setting)
+    {
+        while (true)
+        {
+            if (setting)
+                currentRTPCval -= changePerSecond * Time.fixedDeltaTime;
+            else
+                currentRTPCval += Time.fixedDeltaTime * changePerSecond;
+
+            if (currentRTPCval > 100 && !setting)
+            {
+                currentRTPCval = 100;
+                yield break;
+            }
+
+            if (currentRTPCval < 0 && setting)
+            {
+                currentRTPCval = 0;
+                yield break;
+            }
+
+            Debug.Log(currentRTPCval);
+            timeRTPC.SetGlobalValue(currentRTPCval);
+
+            yield return new WaitForFixedUpdate();
         }
     }
 }

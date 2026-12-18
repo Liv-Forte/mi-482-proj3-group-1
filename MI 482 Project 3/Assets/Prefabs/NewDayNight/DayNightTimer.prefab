@@ -48,3 +48,8 @@ MonoBehaviour:
   moonLight: {fileID: 0}
   dayTimer: 30
   nightTimer: 60
+  timeRTPC:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: c1e4a169286a49642ba9f32eb782503c, type: 2}
+  changePerSecond: 10
