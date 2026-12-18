@@ -53,7 +53,7 @@ MonoBehaviour:
   OnQuotaFail:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 8503624971692028615, guid: 02d7fc0fc580ce54f88facb3a9978a33, type: 3}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
