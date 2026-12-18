@@ -239,13 +239,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4434200378628183436, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 15369095}
   m_SourcePrefab: {fileID: 100100000, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
 --- !u!4 &15369093 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7197746965333425667, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
   m_PrefabInstance: {fileID: 15369092}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &15369094 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4434200378628183436, guid: 3f4d5624f23cd484989440580da11a2b, type: 3}
+  m_PrefabInstance: {fileID: 15369092}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &15369095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15369094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
+  seedPrefab: {fileID: 0}
 --- !u!1 &27715398
 GameObject:
   m_ObjectHideFlags: 0
@@ -657,13 +678,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1511786850485953908, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 142308009}
   m_SourcePrefab: {fileID: 100100000, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
 --- !u!4 &142308007 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2344506281509588729, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
   m_PrefabInstance: {fileID: 142308006}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &142308008 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1511786850485953908, guid: f16dcdc0a89d33943926b3e262c5fcac, type: 3}
+  m_PrefabInstance: {fileID: 142308006}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &142308009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142308008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
+  seedPrefab: {fileID: 0}
 --- !u!4 &155315912 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3442553064814015808, guid: f022f44d8078cfa4ebfdd9e23222ea25, type: 3}
@@ -2856,13 +2898,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4068389127086119893, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1241083565}
   m_SourcePrefab: {fileID: 100100000, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
 --- !u!4 &1241083563 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3093877964272754103, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
   m_PrefabInstance: {fileID: 1241083562}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1241083564 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4068389127086119893, guid: f7bebf6fce7f37a469740d9810551f67, type: 3}
+  m_PrefabInstance: {fileID: 1241083562}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1241083565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241083564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
+  seedPrefab: {fileID: 0}
 --- !u!1001 &1273753186
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4258,13 +4321,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2902982363998589899, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1801896001}
   m_SourcePrefab: {fileID: 100100000, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
 --- !u!4 &1801895999 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6311712614670430767, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
   m_PrefabInstance: {fileID: 1801895998}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1801896000 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2902982363998589899, guid: f729753bc87f067448f5f65c60a3e6bb, type: 3}
+  m_PrefabInstance: {fileID: 1801895998}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1801896001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1801896000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbde205e2bd74e4cbd185696be6147a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfiniteSeedSpawn
+  seedPrefab: {fileID: 0}
 --- !u!4 &1803505555 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5695085950624016414, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
