@@ -5712,6 +5712,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 818585343448210944, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
+      propertyPath: m_MovementType
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2252745610762748956, guid: 0e27aa1eb5608a9488c416d6e6b35e16, type: 3}
       propertyPath: m_UseGravity
       value: 1
