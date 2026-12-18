@@ -90,8 +90,8 @@ public class QuotaManager : MonoBehaviour
                 quota = Mathf.CeilToInt(quota * quotaIncreaseMultiplier);
                 collected = 0;
 
-                newDayTimer += 5;
-                newNightTimer += 5;
+                //newDayTimer += 5;
+                //newNightTimer += 5;
             }
             else if(collected < quota)
             {
