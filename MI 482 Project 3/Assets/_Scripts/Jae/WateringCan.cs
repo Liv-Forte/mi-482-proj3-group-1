@@ -17,6 +17,7 @@ public class WateringCan : MonoBehaviour
     void Update()
     {
         float yrot = transform.eulerAngles.x % 360;
+        Debug.Log(yrot);
         if (pourRotation.x <= yrot && yrot <= pourRotation.y)
         {
             if (Time.time - lastSpawnTime < waterSpawnInterval)

@@ -55,6 +55,8 @@ MonoBehaviour:
   - {fileID: 8959795966112416564, guid: e841d6175c8ea6043bcab7cc5c1ff53a, type: 3}
   growTime: 30
   harvestCrop: {fileID: 4975737163220989647, guid: 0f5e3ae0aec51f64289cb91dc4f6c934, type: 3}
+  badHarvestCrop: {fileID: 4975737163220989647, guid: 680f3872bfc32431e9c80614537ae2e5, type: 3}
+  badFinalStage: {fileID: 8959795966112416564, guid: 77fcad05d3f1748d79b2ae9d827033b6, type: 3}
 --- !u!54 &4328623164449116760
 Rigidbody:
   m_ObjectHideFlags: 0
