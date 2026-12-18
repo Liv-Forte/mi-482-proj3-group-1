@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Scripts/Lexi/replaybuttonstyle.uss?fileID=7433441132597879392&amp;guid=6e716a66180a10746b7ba861da1fc614&amp;type=3#replaybuttonstyle"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(174, 111, 42);">
+        <ui:Label text="You have" style="-unity-text-align: upper-center; font-size: 50px;"/>
+        <ui:Label text="FAILED" style="-unity-text-align: upper-center; font-size: 50px; -unity-font-style: bold; color: rgb(200, 0, 0);"/>
+        <ui:Label text="to reach quota. &#10;The Company has deemed you unsuccessful and let the zombies rampage the farm. " style="white-space: normal; flex-wrap: wrap; height: 177px; font-size: 35px; -unity-text-align: upper-center;"/>
+        <ui:Button text="Restart" name="Button" class="buttonstyle" style="font-size: 45px;"/>
+    </ui:VisualElement>
+</ui:UXML>
