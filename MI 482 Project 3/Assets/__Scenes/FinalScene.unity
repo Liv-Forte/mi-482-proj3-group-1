@@ -2503,7 +2503,7 @@ PrefabInstance:
       objectReference: {fileID: 797933850}
     - target: {fileID: 4895810452082581751, guid: 2ac840acb2484b344955af6c27ade714, type: 3}
       propertyPath: initialQuota
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4895810452082581751, guid: 2ac840acb2484b344955af6c27ade714, type: 3}
       propertyPath: fullDayAmount
